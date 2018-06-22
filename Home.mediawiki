@@ -1,0 +1,38 @@
+[[File:Door_display_prototype_1.png|thumb|An early prototype using a 4" Waveshare e-ink display]]
+== Summary ==
+The wall-ink project uses an Espressif ESP8266 microcontroller to display web-hosted images on an inexpensive SPI based e-ink screen.  This repo contains the firmware for the ESP8266.  The server side repo will be added shortly.  The electronics and 3D CAD files repo will also be added shortly.
+
+
+More information about the project can be found on the following pages:
+
+[[Admin:Door Display Server]]
+
+[[Admin:Door Display Firmware]]
+
+[[Admin:Door display hardware]]
+
+== Software Overview ==
+The door-display software lives mostly in the door-display group. There is a git repository at '''door-display/image_gen''' which tracks all of the server-side source code. There is a git repository at '''door-display/Arduino/current_firmware''' that tracks the ESP8266 firmware source code. You can easily view the history of these repositories by navigating to the correct directory and using the following command: '''<pre>git log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold cyan)%aD%C(reset) %C(bold green)(%ar)%C(reset)%C(bold yellow)%d%C(reset)%n''          %C(white)%s%C(reset) %C(dim white)- %an%C(reset)'</pre>'''
+=== Important Parts ===
+==== Firmware ====
+The ESP8266 firmware is an Arduino sketch; it resides in the caedm/wall-ink repository
+
+See [[Admin:Door Display Firmware]] for more information.
+==== Webserver ====
+The webserver code serves several purposes:
+* It processes requests made by devices and supplies them with images
+* It generates the images it supplies
+* It notifies the database when a device checks in
+* It serves a webpage for administrators to edit the settings for the devices
+
+See [[Admin:Door Display Server]] for more information.
+
+See [[Admin:Door_Display_Server#Database]] for more information.
+
+== Troubleshooting ==
+==== The image won't change at all, even when I switch layouts ====
+Make sure the permissions for the files in the /www/image_data/ directory are all set to 660.
+==== I can't flash the microcontroller ====
+You must hold the flash button (or have the flash jumper in the flash position) at least until the device has started to flash. It is often necessary to reboot the chip while holding this button before flashing.
+==== The webserver got updated and everything broke! ====
+This is expected. PHP versions only get about 3 years of use before they become deprecated and the entire codebase needs to be touched up. I recommend re-writing the relevant files in something with better long-term support than PHP.
