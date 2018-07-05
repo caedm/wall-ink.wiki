@@ -1,0 +1,16 @@
+==Screen circuit==
+
+==ESP8266==
+
+==Power regulation==
+
+==Deep sleep wake-up==
+
+==Voltage monitoring==
+To have the ESP8266 monitor the voltage across its supply pins (3V3 and GND), the ADC pin (Pin 2) must be left floating.  The rest is all handled within the [[firmware]].  Experience shows that the voltage values produced by the internal monitoring of the supply voltage are not at all accurate, but a change in supply voltage can be detected reliably.  Supply voltage will be constant for months on end, and then it will drop off quickly when the batteries are close to exhaustion.
+==User input==
+
+==Firmware update circuitry==
+
+
+
