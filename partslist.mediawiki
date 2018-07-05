@@ -97,9 +97,11 @@ Example suppliers have no affiliation to the project. They are simply an example
 | 1
 | Case back / mounting bracket
 | Use provided CAD files and 3D print
+|-
 | 1
 | Case front / circuit board mount / battery holder
 | Use provided CAD files and 3D print
+|-
 | 1
 | Screen surround
 | TBD
