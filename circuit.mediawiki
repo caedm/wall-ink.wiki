@@ -3,11 +3,18 @@
 ==ESP8266==
 
 ==Power regulation==
+The HT7333 was chosen for it's low dropout voltage, low quiescent current, and low cost.  It can handle up to 500mW of power consumption, which is well within the several-hundred miliamp current spikes that the ESP8266 can draw when using WiFi.  Dropout voltage is around 90mV, which means the HT7333 only needs 90mV over 3.3v to hold its output at 3.3v.  The quiescent current is around 4uA, which means that the supply batteries can be left plugged in for years without the voltage regulator draining the batteries.  The HT7333 can handle a maximum voltage of 12v (DC).
+
+The HT7333 spec sheet calls for an input capacitor of roughly 10uF, but a much larger 1000uF capacitor was used on the output side.  Relatively huge spikes of current can be drawn from the ESP8266 during WIFI operation, and the massive 1000uF capacitor completely smooths all of these spikes away.  "Low leakage current" capacitors from Nichicon were used to minimize constant battery drain from both the input and output capacitors on the voltage regulator.  Leakage current for these "low leakage current" capacitors are rated at 0.002CV, so at 1000uF and 3.3v, that is only 6.6uA of constant leakage.  If a standard capacitor were to be used, the leakage would be 0.01CV, or 33uA of constant leakage current. This could potentially mean months of less battery life for your project.  The same 0.002CV vs 0.01CV leakage current math would apply for the 10uF capacitor, but since the capacitor is 100 times smaller, the leakage is also 100 times less.  A standard capacitor could be used here without much consequence.
+
 
 ==Deep sleep wake-up==
 
 ==Voltage monitoring==
-To have the ESP8266 monitor the voltage across its supply pins (3V3 and GND), the ADC pin (Pin 2) must be left floating.  The rest is all handled within the [[firmware]].  Experience shows that the voltage values produced by the internal monitoring of the supply voltage are not at all accurate, but a change in supply voltage can be detected reliably.  Supply voltage will be constant for months on end, and then it will drop off quickly when the batteries are close to exhaustion.
+To have the ESP8266 monitor the voltage across its supply pins (3V3 and GND), the ADC pin (Pin 2) must be left floating.  With the ADC pin left floating, the ESP8266 can use that input internally to monitor the input voltage on 3V3.  Experience however, shows that the voltage values acquired by the internal monitoring of the supply voltage are not at all accurate, but are still useful since a change in supply voltage can be detected reliably.  Since the input voltage to the ESP8266 is regulated, the supply voltage will be constant for months or years on end, and then it will drop off quickly when the batteries are close to exhaustion. So for example, the supply voltage will read 3.05v for a year, and then it slowly decays down to 2.52v over the course of 3-4 weeks.  Eventually the the device stops checking in.  The idea would be to detect the downward slump in voltage as a "replace the batteries" event.  
+
+The input voltage to the circuit board from the at three AA batteries in series should be around 4.5v, but will be regulated down to 3.3v at the output of the HT7333.  For whatever reason, the ESP8266 rarely shows 3.3v coming out of the HT7333 when using the ADC to monitor the internal voltage. An experiment was conducted sampling over 50 ESP8266 chips using the same USB 5v as an input to a HT7333, and all of the ESP8266 chips responded with voltages ranging between 3.0v and 3.3v.  Using a standard volt meter, the output voltage of the HT7333 and the input voltage on all of these ESP8266 chips were actually 3.3v. 
+
 ==User input==
 
 ==Firmware update circuitry==
