@@ -1,5 +1,6 @@
 ==Parts list==
 Example suppliers have no affiliation to the project. They are simply an example of where these parts can be found.  <br> Many of these examples are bulk purchases for building 50-100 units.
+[[File:https://i.imgur.com/cEBkq4L.png|thumb|Wall-ink circuit board with all components soldered on]]
 
 {| class="wikitable"
 !colspan="3"|Off the shelf parts
