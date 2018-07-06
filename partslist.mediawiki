@@ -31,7 +31,7 @@ Example suppliers have no affiliation to the project. They are simply an example
 | https://www.mouser.com/ProductDetail/Nichicon/UKL1C100MDDANATD
 |-
 | 1
-| 470uF capacitor
+| 470pF capacitor
 | https://www.mouser.com/ProductDetail/594-K471K15X7RF53H5
 |-
 | 3
