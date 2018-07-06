@@ -18,6 +18,9 @@ To have the ESP8266 monitor the voltage across its supply pins (3V3 and GND), th
 The input voltage to the circuit board from the at three AA batteries in series should be around 4.5v, but will be regulated down to 3.3v at the output of the HT7333.  For whatever reason, the ESP8266 rarely shows 3.3v coming out of the HT7333 when using the ADC to monitor the internal voltage. An experiment was conducted sampling over 50 ESP8266 chips using the same USB 5v as an input to a HT7333, and all of the ESP8266 chips responded with voltages ranging between 3.0v and 3.3v.  Using a standard volt meter, the output voltage of the HT7333 and the input voltage on all of these ESP8266 chips were actually 3.3v. 
 
 ==User input==
+A simple push button is placed between RESET and GND with a 470pf capacitor for debouncing purposes.  Pushing this button reboots the ESP8266.  If the device was in deep-sleep, this forces the device to boot and run the firmware program.
+
+Admin-Run-Flash switch
 
 ==Firmware update circuitry==
 
