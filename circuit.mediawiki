@@ -1,4 +1,5 @@
-==Screen circuit==
+==Screen and screen hat==
+The screen is a 640x384 pixel e-ink dispay from either "Good Display" or "Waveshare".  They
 
 ==ESP8266==
 
