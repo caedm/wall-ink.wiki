@@ -27,7 +27,7 @@ Example suppliers have no affiliation to the project. They are simply an example
 |-
 | 1 
 | Low leakage current 6.3v 1000uF capacitor
-|
+|See discussion on [[circuit#power-regulation|low leakage capacitor selection]]
 | https://www.mouser.com/ProductDetail/Nichicon/UKL0J102MPD
 |-
 | 1
