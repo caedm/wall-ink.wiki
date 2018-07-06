@@ -14,8 +14,7 @@ Example suppliers have no affiliation to the project. They are simply an example
 | 1
 | ESP8266 microprocessor (ESP-12F tested with firmware)
 | Any ESP-12 module should work, but we specifically used ESP-12F from AI Thinker in all of our development and testing
-| https://www.ebay.com/itm/10x-ESP8266-ESP-12F-Upgradeable-FREE-SHIPPING-ship-within-2-biz-days/282048397266?hash=item41ab64ffd2:g:MJUAAOSwN6JY-tvD
-|-
+| https://www.ebay.com/itm/282048397266
 | 1
 | 640x384, 7.5inch E-Ink display HAT
 |
