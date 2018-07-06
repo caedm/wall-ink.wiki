@@ -83,7 +83,7 @@ Example suppliers have no affiliation to the project. They are simply an example
 |-
 | 2
 | Battery conversion plate (Contains a positive and negative battery terminal on one piece of metal) 
-|
+| Plates from different manufacturers may be different widths, make sure your 3d printed battery modules match the width of your conversion plates and terminal clips.
 | https://www.ebay.com/itm/113014203825
 |-
 | 1 pair 
