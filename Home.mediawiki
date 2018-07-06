@@ -1,38 +1,17 @@
-[[File:Door_display_prototype_1.png|thumb|An early prototype using a 4" Waveshare e-ink display]]
-== Summary ==
-The wall-ink project uses an Espressif ESP8266 microcontroller to display web-hosted images on an inexpensive SPI based e-ink screen.  This repo contains the firmware for the ESP8266.  The server side repo will be added shortly.  The electronics and 3D CAD files repo will also be added shortly.
+# Circuit
+The wall-ink circuit contains a the following sections: the screen, the ESP8266 microprocessor, power regulation, deep-sleep wakeup, voltage monitoring, user-input, and firmware update circuitry.  See the [wiki](https://github.com/caedm/wall-ink/wiki/circuit) for a full explanation of this circuitry.
+<img src="https://i.imgur.com/yiEXq9H.png" width="500">
 
+# PCB layout
+A two-sided PCB layout is part of the project including both the Eagle board and the gerber files.  The gerber files can simply be uploaded to a company to make the boards as seen here without any knowledge of PCB layout or design.  You will however, need to purchase all of [the parts](https://github.com/caedm/wall-ink/wiki/partslist)  and solder them to the board.  There are only two surface mount components, which are large enough to be hand soldered.
 
-More information about the project can be found on the following pages:
+<img src="https://i.imgur.com/uxgWvmZ.png" width="300"><img src="https://i.imgur.com/cEBkq4L.png" width="360">
 
-[[Admin:Door Display Server]]
+# Parts list
+A full list of parts and suppliers can be found in the [wiki parts list](https://github.com/caedm/wall-ink/wiki/partslist).
 
-[[Admin:Door Display Firmware]]
+# Firmware
+Although wall-ink was originally designed as a delivery system for room schedules, it can be used to deliver any image to an e-ink screen.  When the wall-ink firmware [[boots]], it attaches to WiFi, gets a DHCP address, and then contacts the [[web server]] it has been configured to pull an [[image]] from.  It downloads an image, along with instructions of how long to [[sleep]] for.  It can sleep for a few seconds, or many hours.  The firmware was written in C using the Arduino IDE.
 
-[[Admin:Door display hardware]]
-
-== Software Overview ==
-The door-display software lives mostly in the door-display group. There is a git repository at '''door-display/image_gen''' which tracks all of the server-side source code. There is a git repository at '''door-display/Arduino/current_firmware''' that tracks the ESP8266 firmware source code. You can easily view the history of these repositories by navigating to the correct directory and using the following command: '''<pre>git log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold cyan)%aD%C(reset) %C(bold green)(%ar)%C(reset)%C(bold yellow)%d%C(reset)%n''          %C(white)%s%C(reset) %C(dim white)- %an%C(reset)'</pre>'''
-=== Important Parts ===
-==== Firmware ====
-The ESP8266 firmware is an Arduino sketch; it resides in the caedm/wall-ink repository
-
-See [[Admin:Door Display Firmware]] for more information.
-==== Webserver ====
-The webserver code serves several purposes:
-* It processes requests made by devices and supplies them with images
-* It generates the images it supplies
-* It notifies the database when a device checks in
-* It serves a webpage for administrators to edit the settings for the devices
-
-See [[Admin:Door Display Server]] for more information.
-
-See [[Admin:Door_Display_Server#Database]] for more information.
-
-== Troubleshooting ==
-==== The image won't change at all, even when I switch layouts ====
-Make sure the permissions for the files in the /www/image_data/ directory are all set to 660.
-==== I can't flash the microcontroller ====
-You must hold the flash button (or have the flash jumper in the flash position) at least until the device has started to flash. It is often necessary to reboot the chip while holding this button before flashing.
-==== The webserver got updated and everything broke! ====
-This is expected. PHP versions only get about 3 years of use before they become deprecated and the entire codebase needs to be touched up. I recommend re-writing the relevant files in something with better long-term support than PHP.
+# CAD files
+The "back" or "mounting bracket" of the unit was intended to be permanently affixed to a wall, or other mounting surface.  The unit itself slides into the mounting bracket and is held on by rails and tabs.  There are holes for security screws to stop curious individuals from lifting up on the device to remove it.  Both the front and back together are roughly over 100 grams of plastic.
