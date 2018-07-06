@@ -8,78 +8,97 @@ Example suppliers have no affiliation to the project. They are simply an example
 |-
 !Quantity
 !Item
+!Notes
 !Example supplier
 |-
 | 1
 | ESP8266 microprocessor (ESP-12F tested with firmware)
+| Any ESP-12 module should work, but we specifically used ESP-12F from AI Thinker in all of our development and testing
 | https://www.ebay.com/itm/10x-ESP8266-ESP-12F-Upgradeable-FREE-SHIPPING-ship-within-2-biz-days/282048397266?hash=item41ab64ffd2:g:MJUAAOSwN6JY-tvD
 |-
 | 1
 | 640x384, 7.5inch E-Ink display HAT
+|
 | https://www.waveshare.com/7.5inch-e-paper-hat.htm
 |- 
 | 1
 | HT7333 3.3v voltage regulator in SOT-89 package
+|
 | https://www.ebay.com/itm/251146519807
 |-
 | 1 
 | Low leakage current 6.3v 1000uF capacitor
+|
 | https://www.mouser.com/ProductDetail/Nichicon/UKL0J102MPD
 |-
 | 1
 | Low leakage current 16v 10uF capacitor
+|
 | https://www.mouser.com/ProductDetail/Nichicon/UKL1C100MDDANATD
 |-
 | 1
 | 470pF capacitor
+|
 | https://www.mouser.com/ProductDetail/594-K471K15X7RF53H5
 |-
 | 3
 | 1/8 watt, 5mm spacing 10k Ohm resistor
+|
 | https://www.ebay.com/itm/251931248978
 |-
 | 3
 | 1/8 watt, 5mm spacing 470 Ohm resistor
+|
 | https://www.ebay.com/itm/251931239090
 |-
 | 1
 | 1x3 pitch pin header, right angle, 2.54mm
+|
 | https://www.ebay.com/itm/282838405203
 |-
 | 1
 | SS13D07 Slide Switch 1P3T 4Pin W/ Handle 6mm 3 position
+|
 | https://www.ebay.com/itm/201752610967
 |-
 | 1
 | 6x6x14.5mm Right Angle 2 Pin Momentary Tactile Tact Push Button Switch
+|
 | https://www.ebay.com/itm/182286331698
 |-
 | 1
 | Micro JST PH 2.0 2Pin Right-Angle Socket Male and Connector Female w./ wire
+|
 | https://www.ebay.com/itm/202013987748
 |-
 | 1
 | JST-PH 2.0mm Pitch 8-Pin Male Right Angle Connector Shrouded Header Socket
+|
 | https://www.ebay.com/itm/181705655724
 |-
 | 1
 | JST_PH 2.0mm Pitch 8-pin double end female cable 
+|
 | https://www.ebay.com/itm/192369804646
 |-
 | 2
 | Battery conversion plate (Contains a positive and negative battery terminal on one piece of metal) 
+|
 | https://www.ebay.com/itm/113014203825
 |-
 | 1 pair 
 | One positive battery terminal and one negative battery terminal
+|
 | https://www.amazon.com/VNDEFUL-Battery-Positive-Negative-Conversion/dp/B072379C1R/
 |-
 | 2
 | M2 x 6mm Black Phillips Cross Pan Head Self Tapping Electronic Screws
+|
 | https://www.ebay.com/itm/182563734073
 |-
 | 4
 | M2 x 4mm Black PHillips Cross Pan Head Self Tapping Electronic Screws
+|
 | https://www.ebay.com/itm/182563732464
 |}
 
@@ -88,21 +107,26 @@ Example suppliers have no affiliation to the project. They are simply an example
 |-
 !Quantity
 !Item
+!Notes
 !Example supplier
 |-
 | 1
 | Printed circuit board
+|
 | Use provided gerber files and have the boards made at a place such as jlcpcb.com, elecrow.com, or oshpark.com
 |-
 | 1
 | Case back / mounting bracket
+|
 | Use provided CAD files and 3D print
 |-
 | 1
 | Case front / circuit board mount / battery holder
+|
 | Use provided CAD files and 3D print
 |-
 | 1
 | Screen surround
+|
 | TBD
 |}
