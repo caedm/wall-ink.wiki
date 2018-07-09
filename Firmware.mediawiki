@@ -3,7 +3,7 @@
 [[File:Esp8266_dev.png|thumb|250px]]
 
 == Summary ==
-The Door Display Firmware was written for the ESP8266 using the Arduino stack. It downloads an image, displays it to a screen, and sleeps for a while.
+The Wall-Ink firmware was written for the ESP8266 using the Arduino stack. It downloads an image, displays it to a screen, and sleeps for a while.
 
 == Building ==
 The firmware was built using Arduino IDE 1.8.5. It used ESP8266 board version 2.3.0. It used commit af110914ef6618a974a062a860185aeeb0dc9e67 of the library found here: https://github.com/caedm/GxEPD. It used the Adafruit GFX library version 1.2.3. Later versions of these libraries may work, but these are included for reference in case they don't.
