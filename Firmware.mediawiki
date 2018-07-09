@@ -3,7 +3,7 @@
 [[File:Esp8266_dev.png|thumb|250px]]
 
 == Summary ==
-The Door Display Firmware was written for the ESP8266 using the Arduino stack. It is located at '''door-display/Arduino/current_firmware/stream_screen'''.
+The Door Display Firmware was written for the ESP8266 using the Arduino stack. It downloads an image, displays it to a screen, and sleeps for a while.
 
 == Building ==
 The firmware was built using Arduino IDE 1.8.5. It used ESP8266 board version 2.3.0. It used commit af110914ef6618a974a062a860185aeeb0dc9e67 of the library found here: https://github.com/caedm/GxEPD. It used the Adafruit GFX library version 1.2.3. Later versions of these libraries may work, but these are included for reference in case they don't.
@@ -32,6 +32,15 @@ Go to '''File -> Open''' and select the '''stream_screen.ino''' sketch in '''doo
 Go to '''Sketch''' and select '''Verify/Compile'''
 
 You have now built the firmware!
+
+== Flashing the firmware ==
+To flash the firmware, follow the following steps:
+# Open the Arduino IDE
+# Connect your usb-serial adapter to your computer and to the Wall-Ink display
+# Go to ```Tools -> Port``` and select the correct port
+# Use the switch on the PCB to put the device in flash mode (if using a dev board, you will need to hold the flash button)
+# While the device is still in flash mode, hit the reset button
+# Click the ```Upload``` button in the top-left corner of the screen, which looks like an arrow
 
 == Summary of program execution ==
 When the ESP8266 comes out of deep sleep, the following sequence of events happens:
