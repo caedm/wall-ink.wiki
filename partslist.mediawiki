@@ -18,9 +18,14 @@ Example suppliers have no affiliation to the project. They are simply an example
 |-
 | 1
 | 640x384, 7.5inch E-Ink display HAT
-|
+| The firmware supports other sizes of screens, but there are only case CAD files for a 7.5" screen.
 | https://www.waveshare.com/7.5inch-e-paper-hat.htm
 |- 
+| 1
+| 6 Pin USB 2.0 to TTL UART Module Serial Converter CH340G Module STC 5V/3.3V
+| Any USB to Serial converter will work, but this style was designed to work with the 1x3 pitch pin header, right angle, 2.54mm below.
+| https://www.ebay.com/itm/322596456070
+|-
 | 1
 | HT7333 3.3v voltage regulator in SOT-89 package
 |
