@@ -173,7 +173,7 @@ Using WiFiMulti takes way longer than simply using WiFi.begin. Can't remember ho
 
 == Why things are the way they are ==
 ==== Why isn't this mess divided into more functions? ====
-For some stupid reason, the '''delay()''' and '''yield()''' commands crash the ESP8266 unless they are called from within '''loop()''' or '''setup()'''. If they are not called, the watchdog timer reboots the ESP8266. This has encouraged me to write code in a worse way. Sorry about that.
+For some stupid reason, the '''delay()''' and '''yield()''' commands crash the ESP8266 unless they are called directly from within '''loop()''' or '''setup()'''. The ESP8266 will crash even if these commands are called from other functions which are called from within '''loop()''' or '''setup()'''. If they are not called, the watchdog timer reboots the ESP8266. This has encouraged me to write code in a worse way. Sorry about that.
 ==== Why are you streaming an image instead of downloading the whole thing? ====
 The ESP8266 just doesn't have enough RAM for that.
 ==== Why is the ESP8266 set to sometimes ignore its saved WiFi information, and to instead do a full AP scan? ====
