@@ -3,3 +3,42 @@ A breadboard prototype is a very fast, cheap, and convenient way to do a proof-o
 When ordering an ESP8266 development board, make sure to get an ESP-12 module.  There are many flavors of ESP8266, but wall-ink was designed to run only on an ESP-12, and tested specifically on the ESP-12F.
 
 You will also need a Waveshare e-ink screen.  The wall-ink [[case]] was built for the 7.5 inch screen, but the other size Waveshare screens have been tested with the wall-ink and wall-ink-server software.  There are some limited scheduler layouts in the wall-ink-server for 4.2 inch screens, but more support for the 7.5 inch screen.
+
+
+
+<img src="https://i.imgur.com/EimzrMy.png" width="400">
+
+
+{| class="wikitable"
+!colspan="3"|Parts for a breadboard development board prototype
+|-
+!Quantity
+!Item
+!Notes
+!Example supplier
+|-
+| 1
+| Breadboard
+|
+| 
+|-
+| 1
+| ESP8266 (ESP-12) development board
+|
+| 
+|-
+| 1
+| Waveshare e-ink screen
+|
+| 
+|-
+| Many
+| Wire - 
+|
+|
+|-
+| 1
+| SPST switch and a 470 Ohm resistor 
+|
+|
+|}
