@@ -1,21 +1,19 @@
 
 
-
-
 [[File:Esp8266_dev.png|thumb|250px]]
 
 == Summary ==
 The Door Display Firmware was written for the ESP8266 using the Arduino stack. It is located at '''door-display/Arduino/current_firmware/stream_screen'''.
 
 == Building ==
-The firmware was built using Arduino IDE 1.8.5. It used ESP8266 board version 2.3.0. It used commit a9aed3c97a0bfe8e47d5fac41376ef46e0daf8ee of the library found here: https://github.com/ZinggJM/GxEPD. It used the Adafruit GFX library version 1.2.3. Later versions of these libraries may work, but these are included for reference in case they don't.
+The firmware was built using Arduino IDE 1.8.5. It used ESP8266 board version 2.3.0. It used commit af110914ef6618a974a062a860185aeeb0dc9e67 of the library found here: https://github.com/caedm/GxEPD. It used the Adafruit GFX library version 1.2.3. Later versions of these libraries may work, but these are included for reference in case they don't.
 
 === Setup Your Build Environment ===
 First, you need to install the Arduino IDE. To do this, download the IDE from Arduino's website: https://www.arduino.cc/en/Main/Software
 
 '''Do not install the IDE with your package manager; you will almost certainly end up with an older version!'''
 
-Download the GxEPD library from https://github.com/ZinggJM/GxEPD as a .zip file
+Download the GxEPD library from https://github.com/caedm/GxEPD as a .zip file
 
 Open the Arduino IDE
 
