@@ -22,3 +22,8 @@ Debug mode turns on the serial port at 115200 baud for debugging purposes.  Erro
 Notice that the screen will display a banner over the image to remind the user that debug mode is active. 
  
 <img src="https://i.imgur.com/NXRb06m.png">
+
+Example serial output on a wall-ink device in debug mode:
+
+<img src="https://i.imgur.com/GPDc3NC.png">
+
