@@ -37,10 +37,10 @@ You have now built the firmware!
 To flash the firmware, follow the following steps:
 # Open the Arduino IDE
 # Connect your usb-serial adapter to your computer and to the Wall-Ink display
-# Go to ```Tools -> Port``` and select the correct port
+# Go to '''Tools -> Port''' and select the correct port
 # Use the switch on the PCB to put the device in flash mode (if using a dev board, you will need to hold the flash button)
 # While the device is still in flash mode, hit the reset button
-# Click the ```Upload``` button in the top-left corner of the screen, which looks like an arrow
+# Click the '''Upload''' button in the top-left corner of the screen, which looks like an arrow
 
 == Summary of program execution ==
 When the ESP8266 comes out of deep sleep, the following sequence of events happens:
