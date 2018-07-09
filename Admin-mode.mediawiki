@@ -1,11 +1,12 @@
 =Admin mode=
 When the [[circuit#admin-run-flash-switch | Admin-Run-Flash switch]] is in the "Admin" position, a whole different set of code is run at boot instead of downloading an image from a web server.  In Admin Mode, the ESP8266 starts a WiFi hotspot at boot with the device's MAC address in the SSID.  Attach to this access point with a phone or other device using the password set in the firmware, and you will get access to the web page below.  The default password for the Admin Mode in the firmware is "password123".  To visit the admin web page, browse to https://192.168.1.4 while connected to the device's hotspot.  The e-ink screen will display a message stating that it is in "Admin Mode" and that the batteries are draining quickly.
-<br>
+<br/>
 
 <img src="https://i.imgur.com/OrApJSG.png">
 
 The Admin mode website on a phone:
-<br>
+<br/>
+
 <img src="https://i.imgur.com/00M4ha5.png">
 
 ==Wireless SSID0 and Password0==
@@ -17,6 +18,7 @@ This is the complete URL of where the wall-ink device will get an image to displ
 ==Image key==
 The image key is used to prevent a man in the middle attack on the images presented to the screen.  The device has the image key, and the server also has the image key.  If someone spoofs the server's IP address and hands the device an image to display, the device will not accept it without the image key.  The image key on the server and the client must be the same!
 ==Debug mode==
-Debug mode turns on the serial port at 115200 baud for debugging purposes.  Errors are reported to the serial port.
-Notice that the screen will display a banner over the image to remind the user that debug mode is active.  
+Debug mode turns on the serial port at 115200 baud for debugging purposes.  Errors and other information are reported to the serial port.
+Notice that the screen will display a banner over the image to remind the user that debug mode is active. 
+ 
 <img src="https://i.imgur.com/NXRb06m.png">
