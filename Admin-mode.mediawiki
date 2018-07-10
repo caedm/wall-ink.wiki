@@ -18,7 +18,7 @@ This is the complete URL of where the wall-ink device will get an image to displ
 ==Image key==
 The image key is used to prevent a man in the middle attack on the images presented to the screen.  The device has the image key, and the server also has the image key.  If someone spoofs the server's IP address and hands the device an image to display, the device will not accept it without the image key.  The image key on the server and the client must be the same!
 ==Debug mode==
-Debug mode turns on the serial port at 115200 baud for debugging purposes.  Errors and other information are reported to the serial port.  The serial port on a [development board prototype] is accessed via the USB port, on a [wall-ink device], you will need to attach a USB to serial adapter.
+Debug mode turns on the serial port at 115200 baud for debugging purposes.  Errors and other information are reported to the serial port.  The serial port on a [[development board prototype]] is accessed via the USB port, on a [[wall-ink device]], you will need to attach a USB to serial adapter.
 Notice that the screen will display a banner over the image to remind the user that debug mode is active. 
  
 <img src="https://i.imgur.com/NXRb06m.png">
