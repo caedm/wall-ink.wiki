@@ -156,24 +156,24 @@ When the device is in admin mode, there is an option to enable debugging. When t
 
 == Battery saving measures ==
 Several Battery saving measures have been taken. Here are a few:
-==== Saving WiFi info ====
+;Saving WiFi info
 When the ESP8266 connects to WiFi, information about that connection is saved in RTC memory. This makes the next connection significantly faster. We would be able to save even more time by saving the IP address, thus skipping DHCP. Unfortunately there doesn't seem to be an easy way to get the DHCP lease time, making this dangerous. It is thus not implemented, but if you can find a way to do that it would speed up the process of connecting by 3-5 seconds, making an enormous difference in the battery life of these devices.
-==== Not updating identical images ====
+;Not updating identical images
 If the ESP8266 downloads an image with a hash which matches the hash stored in rtcMemory.imageHash, it will immediate go to sleep instead of downloading the remainder of the file and flashing the screen
-==== Serving static images ====
+;Serving static images
 It is about 1-1.5 seconds faster to serve static images to the ESP8266 than it is to dynamically create the image when the ESP8266 demands it. There is currently support for static images to be manually added on the server, but if there were a way to generate the images just in advance of the ESP8266's checkins that would be beneficial.
-==== Only writing the black pixels to image buffer ====
+;Only writing the black pixels to image buffer
 When the display is initialized, the display buffer is initialized to be white. There is therefore no reason to write the white pixels to that buffer. This optimization saved a little more than 0.6 seconds on the 7" screen.
-==== Not using WiFiMulti unless we don't have saved connection data ====
+;Not using WiFiMulti unless we don't have saved connection data
 Using WiFiMulti takes way longer than simply using WiFi.begin. Can't remember how big the difference is, but I think it's more than 1 second.
 
 == Why things are the way they are ==
-==== Why isn't this mess divided into more functions? ====
+;Why isn't this mess divided into more functions?
 For some stupid reason, the '''delay()''' and '''yield()''' commands crash the ESP8266 unless they are called directly from within '''loop()''' or '''setup()'''. The ESP8266 will crash even if these commands are called from other functions which are called from within '''loop()''' or '''setup()'''. If they are not called, the watchdog timer reboots the ESP8266. This has encouraged me to write code in a worse way. Sorry about that.
-==== Why are you streaming an image instead of downloading the whole thing? ====
+;Why are you streaming an image instead of downloading the whole thing?
 The ESP8266 just doesn't have enough RAM for that.
-==== Why is the ESP8266 set to sometimes ignore its saved WiFi information, and to instead do a full AP scan? ====
+;Why is the ESP8266 set to sometimes ignore its saved WiFi information, and to instead do a full AP scan?
 Without this, the ESP8266 would be stuck forever to whichever AP it first attaches to, unless that AP disappears entirely. This way the device can be moved down the hall a little ways and the ESP8266 will, within a few dozen power cycles, pick the new closest AP.
-==== Why not use WiFi.persistent? ====
+;Why not use WiFi.persistent?
 It saves the connection info to flash for every reboot. This kills the flash.
 
