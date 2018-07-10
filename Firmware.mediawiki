@@ -128,7 +128,7 @@ The EEPROM is persists even when power is disconnected, but has a limited number
 :A sha1 hash of the rest of the data stored in EEPROM, used to detect memory corruption
 
 == Admin mode ==
-When GPIO4 is pulled low (when the switch on the PCB is set to Admin), the ESP8266 will boot into admin mode. This means that it will set itself up as a wifi access point with an ssid of '''BYU DD''' followed by its MAC address. It will then start a webserver on '''192.168.4.1'''. Visitors to the web page hosted there will be able to change the settings stored in the EEPROM.
+When GPIO4 is pulled low (when the switch on the PCB is set to Admin), the ESP8266 will boot into [[admin mode]]. This means that it will set itself up as a wifi access point with an ssid of '''BYU DD''' followed by its MAC address. It will then start a webserver on '''192.168.4.1'''. Visitors to the web page hosted there will be able to change the settings stored in the EEPROM.
 
 Debugging
 SSID0 & SSID1 how they work
