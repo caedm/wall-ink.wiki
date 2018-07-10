@@ -1,7 +1,3 @@
-
-
-__NOTOC__
-
 == Summary ==
 The Wall-Ink firmware was written for the ESP8266 using the Arduino stack. It downloads an image, displays it to a screen, and sleeps for a while.
 
@@ -44,71 +40,71 @@ To flash the firmware, follow the following steps:
 
 == Summary of program execution ==
 When the ESP8266 comes out of deep sleep, the following sequence of events happens:
-==== Boot ====
+;Boot
 The ESP8266 boots. This takes about 0.3 seconds.
-==== Check admin mode switch ====
+;Check admin mode switch
 The ESP8266 checks to see if it's in admin mode. If it is, it starts broadcasting as a wifi access point.
-==== Connect to WiFi ====
+;Connect to WiFi
 If the ESP8266 is using information stored from a previous connection, connecting to WiFi takes the ESP8266 1-5 seconds. Most of this time is spent waiting for a DHCP lease. Otherwise, it takes about an extra 10 seconds for the ESP8266 to scan the different access points to determine which has the best connection.
-==== Get beginning of image file ====
+;Get beginning of image file
 If the file is a dynamically generated file, this takes 1-3 seconds. This is because the server needs to go through the process of contacting the relevant databases and generating it; more information on that process can be found at the [https://github.com/caedm/wall-ink-server Wall-Ink-Server github repo]. If the file is a static file, it usually takes 0.1-0.5 seconds.
-==== Process beginning of the file ====
+;Process beginning of the file
 The beginning of the image file contains certain useful data: the current time, the next time the ESP8266 should update, and a hash of the image. The ESP8266 first checks the image hash against the last one it stored. It then checks the current time against the time it expects it to be, and adjusts its sleep time accordingly. It then stores these values. If the image hashes matched, it immediately goes to sleep. Otherwise, it downloads the rest of the file. This step takes <0.1 seconds.
-==== Initialize the display and download remainder of the file ====
+;Initialize the display and download remainder of the file
 The ESP8266 initializes the display. It then downloads the rest of the file in chunks, and decompresses each chunk into an image buffer before moving on to the next one. This process usually takes about .4 seconds. Note that it only draws the black pixels; this is because the display buffer is pre-initialized to white. This optimization saves about .6 seconds.
-==== Verify the image ====
+;Verify the image
 After the entire image has been downloaded, the EPS8266 hashes it. It also hashes the image key. It then hashes the two hashes together and compares the result against the hash that came with the image. If they don't match, it is assumed that the image was served by an impostor server and the device sleeps. This step takes <0.1 seconds.
-==== Update the screen ====
+;Update the screen
 The ESP8266 updates the screen. On a 7" Waveshare display this takes 5 seconds. The time for the 4" Waveshare display is unknown.
 
 == Define values ==
-==== FIRMWARE_VERSION ====
-The version of the firmware that gets reported to the server
-==== DEVICE_TYPE ====
-Possible values are integers from 0-4. Describes the screen layout.
-==== ADMIN_MODE_ENABLED ====
-Whether admin mode is enabled, 0 or 1.
-==== MAX_SLEEP ====
-The longest the ESP8266 will try to deep sleep for at a time, in seconds. It might not be safe to increase this.
-==== MIN_SLEEP ====
-The shortest the ESP8266 will try to deep sleep for at a time, in seconds.
-==== INITIAL_CRASH_SLEEP_SECONDS ====
-The number of seconds the ESP8266 waits after the first crash before trying again. This number actually gets multiplied by 4, so a value of 15 really means 60.
-==== INITIAL_DRIFT_SECONDS ====
-The number of seconds the ESP8266 adds to its sleep time by default to adjust for time drift in the RTC. This doesn't matter too much, because the ESP8266 will adapt this value as it runs. Note that this time drift compensation won't work well for sleep times of more than a few hours.
-==== ADMIN_PASSWORD ====
-This is the password you'll need if you want to connect to the device when it is in admin mode
-==== DEFAULT_IMAGE_KEY ====
-This is the image key your device will start with. It can be changed later in admin mode. Note that if you change it here, you'll also want to change it in compessImage.cpp on the server.
+;FIRMWARE_VERSION
+:The version of the firmware that gets reported to the server
+;DEVICE_TYPE
+:Possible values are integers from 0-4. Describes the screen layout.
+;ADMIN_MODE_ENABLED
+:Whether admin mode is enabled, 0 or 1.
+;MAX_SLEEP
+:The longest the ESP8266 will try to deep sleep for at a time, in seconds. It might not be safe to increase this.
+;MIN_SLEEP
+:The shortest the ESP8266 will try to deep sleep for at a time, in seconds.
+;INITIAL_CRASH_SLEEP_SECONDS
+:The number of seconds the ESP8266 waits after the first crash before trying again. This number actually gets multiplied by 4, so a value of 15 really means 60.
+;INITIAL_DRIFT_SECONDS
+:The number of seconds the ESP8266 adds to its sleep time by default to adjust for time drift in the RTC. This doesn't matter too much, because the ESP8266 will adapt this value as it runs. Note that this time drift compensation won't work well for sleep times of more than a few hours.
+;ADMIN_PASSWORD
+:This is the password you'll need if you want to connect to the device when it is in admin mode
+;DEFAULT_IMAGE_KEY
+:This is the image key your device will start with. It can be changed later in admin mode. Note that if you change it here, you'll also want to change it in compessImage.cpp on the server.
 
 == RTC memory ==
 The RTC memory is memory that persists even when the ESP8266 is in deep sleep mode. There is only a half-kilobyte of RTC memory, but it is still very useful. This is because unlike flash memory, RTC memory can withstand a virtually unlimited number of reads and writes. We store the following variables in RTC memory:
-==== crc32 ====
-This is a hash which is used to verify that the RTC memory hasn't been corrupted during a deep-sleep cycle, or if the ESP8266 is booting for the first time.
-==== currentTime ====
-This is the current time, in Unix time.
-==== nextTime ====
-This is the next time the ESP8266 plans on waking, in Unix time
-==== elapsedTime ====
-This is the estimated amount of time the ESP8266 thinks has elapsed since it started sleeping
-==== driftSeconds ====
-This is the number of seconds added to the sleep time to account for time drift in the RTC.
-==== crashSleepSeconds ====
-This is the number of seconds the ESP8266 will sleep for after a crash. It is multplied by 4 before each sleep cycle, but will never be allowed to exceed 1 day.
-==== channel ====
-This is the wifi channel the ESP8266 last connected to.
-==== bssid ====
-This is the MAC address of the last wireless access point the ESP8266 connected to.
-==== padding ====
-The RTC memory can only store memory in 4-byte chunks, so a 1-byte padding variable was added. Just to be clear, nothing is stored here and this variable is not used. Don't remove it though, or the firmware will break.
-==== ssid ====
-This is the SSID of the last wireless access point the ESP8266 connected to.
-==== password ====
-This is the password of the last wireless access point the ESP8266 connected to.
-==== imageHash ====
-This is a hash of the last image to have been downloaded and displayed to the screen.
-==== errorCode ====
-This is the last unreported error to have occurred. It will upload this next time it contacts the server, and then reset the value to 0.
+;crc32
+:This is a hash which is used to verify that the RTC memory hasn't been corrupted during a deep-sleep cycle, or if the ESP8266 is booting for the first time.
+;currentTime
+:This is the current time, in Unix time.
+;nextTime
+:This is the next time the ESP8266 plans on waking, in Unix time
+;elapsedTime
+:This is the estimated amount of time the ESP8266 thinks has elapsed since it started sleeping
+;driftSeconds
+:This is the number of seconds added to the sleep time to account for time drift in the RTC.
+;crashSleepSeconds
+:This is the number of seconds the ESP8266 will sleep for after a crash. It is multplied by 4 before each sleep cycle, but will never be allowed to exceed 1 day.
+;channel
+:This is the wifi channel the ESP8266 last connected to.
+;bssid
+:This is the MAC address of the last wireless access point the ESP8266 connected to.
+;padding
+:The RTC memory can only store memory in 4-byte chunks, so a 1-byte padding variable was added. Just to be clear, nothing is stored here and this variable is not used. Don't remove it though, or the firmware will break.
+;ssid
+:This is the SSID of the last wireless access point the ESP8266 connected to.
+;password
+:This is the password of the last wireless access point the ESP8266 connected to.
+;imageHash
+:This is a hash of the last image to have been downloaded and displayed to the screen.
+;errorCode
+:This is the last unreported error to have occurred. It will upload this next time it contacts the server, and then reset the value to 0.
 
 == EEPROM ==
 The EEPROM is persists even when power is disconnected, but has a limited number of reads & writes. This makes it optimal for saving things such as settings. Options set while in admin mode get stored here.
