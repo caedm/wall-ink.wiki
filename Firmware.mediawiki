@@ -133,18 +133,13 @@ When GPIO4 is pulled low (when the switch on the PCB is set to Admin), the ESP82
 For more information, see the [[Admin-mode]] wiki page.
 
 == WIFI connectivity ==
-TODO
+At the top of the sketch, you may define up to 2 default SSIDs and passwords. The Wall-Ink device will, upon booting for the first time, scan for nearby wifi hotspots
 
 == GET request ==
-After the Wall-Ink display connects to wifi, it makes a get request: '''yourbaseurlhere?mac_address=ECFABC0DBAED&firmware=2.07c_debug&error=0&voltage=2.87'''
-
-
-
-== Battery monitoring==
-TODO
+After the Wall-Ink display connects to wifi, it makes an http GET request that looks something like this: '''yourbaseurlhere?mac_address=ECFABC0DBAED&firmware=2.07c&error=0&voltage=3.05'''
 
 == Error reporting==
-TODO
+When there is an error, it is saved to RTC memory and reported next time the device checks in. The error codes are then logged to '''www/log.txt'''. The key is at https://github.com/caedm/wall-ink/blob/master/stream_screen/error_codes.txt
 
 == Serial debugging ==
 When the device is in [[admin mode]], there is an option to enable [[Admin-mode#debug-mode|serial debugging]]. When this option is enabled, you can use a USB to Serial adapter to connect to the device at 115200 baud to get some debug information from it.
