@@ -1,6 +1,6 @@
 
 
-[[File:Esp8266_dev.png|thumb|250px]]
+__NOTOC__
 
 == Summary ==
 The Wall-Ink firmware was written for the ESP8266 using the Arduino stack. It downloads an image, displays it to a screen, and sleeps for a while.
