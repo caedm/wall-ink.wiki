@@ -11,7 +11,7 @@ The firmware was built using Arduino IDE 1.8.5. It used ESP8266 board version 2.
 === Setup Your Build Environment ===
 First, you need to install the Arduino IDE. To do this, download the IDE from Arduino's website: https://www.arduino.cc/en/Main/Software
 
-'''Do not install the IDE with your package manager; you will almost certainly end up with an older version!'''
+'''TIP:  For Linux users, do not install the IDE with your package manager; you will almost certainly end up with an older version!'''
 
 Download the GxEPD library from https://github.com/caedm/GxEPD as a .zip file
 
