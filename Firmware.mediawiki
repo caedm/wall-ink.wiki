@@ -136,8 +136,8 @@ For more information, see the [[Admin-mode]] wiki page.
 TODO
 
 == GET request ==
-TODO
-What you get back (link to server code)
+After the Wall-Ink display connects to wifi, it makes a get request: '''yourbaseurlhere?mac_address=ECFABC0DBAED&firmware=2.07c_debug&error=0&voltage=2.87'''
+
 
 
 == Battery monitoring==
