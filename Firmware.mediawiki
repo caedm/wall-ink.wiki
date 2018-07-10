@@ -108,24 +108,24 @@ The RTC memory is memory that persists even when the ESP8266 is in deep sleep mo
 
 == EEPROM ==
 The EEPROM is persists even when power is disconnected, but has a limited number of reads & writes. This makes it optimal for saving things such as settings. Options set while in admin mode get stored here.
-==== wifiProfile1Active ====
-A boolean which stores information about whether the 2nd wifi profile is active. This currently does nothing.
-==== baseURL ====
-Contains the location of the image file being downloaded. Parameters get stuck on the end of this URL in the setURL function.
-==== ssid0 ====
-Contains the first wifi profile's ssid
-==== ssid1 ====
-Contains the second wifi profile's ssid
-==== password0 ====
-Contains the first wifi profile's password
-==== password0 ====
-Contains the second wifi profile's password
-==== imageKey ====
-Contains the key used to validate images received from the server
-==== debug ====
-A boolean which stores whether debug mode is active
-==== hash ====
-A sha1 hash of the rest of the data stored in EEPROM, used to detect memory corruption
+;wifiProfile1Active
+:A boolean which stores information about whether the 2nd wifi profile is active. This currently does nothing.
+;baseURL
+:Contains the location of the image file being downloaded. Parameters get stuck on the end of this URL in the setURL function.
+;ssid0
+:Contains the first wifi profile's ssid
+;ssid1
+:Contains the second wifi profile's ssid
+;password0
+:Contains the first wifi profile's password
+;password1
+:Contains the second wifi profile's password
+;imageKey
+:Contains the key used to validate images received from the server
+;debug
+:A boolean which stores whether debug mode is active
+;hash
+:A sha1 hash of the rest of the data stored in EEPROM, used to detect memory corruption
 
 == Admin mode ==
 When GPIO4 is pulled low (when the switch on the PCB is set to Admin), the ESP8266 will boot into admin mode. This means that it will set itself up as a wifi access point with an ssid of '''BYU DD''' followed by its MAC address. It will then start a webserver on '''192.168.4.1'''. Visitors to the web page hosted there will be able to change the settings stored in the EEPROM.
