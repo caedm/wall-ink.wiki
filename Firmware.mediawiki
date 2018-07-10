@@ -133,7 +133,7 @@ When GPIO4 is pulled low (when the switch on the PCB is set to Admin), the ESP82
 For more information, see the [[Admin-mode]] wiki page.
 
 == WIFI connectivity ==
-At the top of the sketch, you may define up to 2 default SSIDs and passwords. The Wall-Ink device will, upon booting for the first time, scan for nearby wifi hotspots
+At the top of the sketch, you may define up to 2 default SSIDs and passwords (these can be changed in [[admin mode]]. The Wall-Ink device will, upon booting for the first time, scan for nearby wifi hotspots. It will connect to whichever has the better signal, and will continue trying to connect to the same access point after each reboot.
 
 == GET request ==
 After the Wall-Ink display connects to wifi, it makes an http GET request that looks something like this: '''yourbaseurlhere?mac_address=ECFABC0DBAED&firmware=2.07c&error=0&voltage=3.05'''
