@@ -1,51 +1,51 @@
+<img src="https://i.imgur.com/bR7Etyk.png" height="350">
 
-<img src="https://i.imgur.com/bR7Etyk.png" height="5">
-==Screen and screen hat==
+# Screen and screen hat
 The screen is a 640x384 pixel e-ink dispay from either "Good Display" or "Waveshare".  They
 
-==ESP8266==
+# ESP8266
 
-==Power regulation==
-The HT7333 was chosen for it's low dropout voltage, low quiescent current, and low cost.  It can handle up to 500mW of power consumption, which is well within the several-hundred miliamp current spikes that the ESP8266 can draw when using WiFi.  Dropout voltage is around 90mV, which means the HT7333 only needs 90mV over 3.3v to hold its output at 3.3v.  The quiescent current is around 4uA, which means that the supply batteries can be left plugged in for years without the voltage regulator draining the batteries.  The HT7333 can handle a maximum voltage of 12v (DC).
+# Power regulation
+The HT7333 was chosen for it's low dropout voltage, low quiescent current, and low cost.  It can handle up to 500mW of power consumption, which is well within the several-hundred milliamp current spikes that the ESP8266 can draw when using WiFi.  Dropout voltage is around 90mV, which means the HT7333 only needs 90mV over 3.3v to hold its output at 3.3v.  The quiescent current is around 4uA, which means that the supply batteries can be left plugged in for years without the voltage regulator draining the batteries.  The HT7333 can handle a maximum voltage of 12v (DC).
 
 The HT7333 spec sheet calls for an input capacitor of roughly 10uF, but a much larger 1000uF capacitor was used on the output side.  Relatively huge spikes of current can be drawn from the ESP8266 during WIFI operation, and the massive 1000uF capacitor completely smooths all of these spikes away.  "Low leakage current" capacitors from Nichicon were used to minimize constant battery drain from both the input and output capacitors on the voltage regulator.  Leakage current for these "low leakage current" capacitors are rated at 0.002CV, so at 1000uF and 3.3v, that is only 6.6uA of constant leakage.  If a standard capacitor were to be used, the leakage would be 0.01CV, or 33uA of constant leakage current. This could potentially mean months of less battery life for your project.  The same 0.002CV vs 0.01CV leakage current math would apply for the 10uF capacitor, but since the capacitor is 100 times smaller, the leakage is also 100 times less.  A standard capacitor could be used here without much consequence.
 
 A 2.0mm PH JST connector was chosen because it was small, inexpensive and available in bulk.
-==Batteries==
+# Batteries
 Any power source from 3.4v up to 12v DC could be used, but for several reasons, a simple group of three AA batteries in series is recommended for this project if used as a room scheduling display updated 1-4 times an hour.  Typically most devices today contain some kind of rechargeable battery.  One of the obvious choices from a physical design standpoint for this project would be a large, flat battery like a lithium polymer battery used in a cellphone.  You could make the case even thinner and sleeker!  Not so fast.  There are reasons we stuck with the good old AA, but your use case may be different.
 
 There are several reasons we chose not to use a LiPo battery.  
-# LiPo batteries have a self discharge rate of over 5% per month.  This means that the batteries would drain by over 60% in a year just by sitting there. In a device such as a cellphone that must be recharged daily, the self-discharge is negligible compared to the power draw from the use of the device.  In the case of a device in deep-sleep, self-discharge is a much bigger deal.  If the battery were to lose 60% of it's power in a year by just sitting there, that would mean we would need to install a battery with over twice the milliamp-hours, just because of long-term internal losses.  So for example, if 2400 mah AAs will run the device for a year, you would need to install a 6000 mah LiPo battery to last as long.  Other rechargeable batteries such as NiCd are much worse and have a self-discharge rate of 10-15% per month. One time use batteries such as Alkaline or Lithium Ion have much longer shelf-life reaching into 5-10 years.
-# Using a LiPo battery would require a charging circuit, which would increase complexity and cost.
-# Charging the wall-ink device would require removing it from the wall for a number of hours while the batteries recharged.
-# Employees would have to visit each unit twice to charge the device; once to remove the device and charge it, and then again to reinstall the charged device.  This nearly doubles the labor cost in powering the devices.
+* LiPo batteries have a self discharge rate of over 5% per month.  This means that the batteries would drain by over 60% in a year just by sitting there. In a device such as a cellphone that must be recharged daily, the self-discharge is negligible compared to the power draw from the use of the device.  In the case of a device in deep-sleep, self-discharge is a much bigger deal.  If the battery were to lose 60% of it's power in a year by just sitting there, that would mean we would need to install a battery with over twice the milliamp-hours, just because of long-term internal losses.  So for example, if 2400 mah AAs will run the device for a year, you would need to install a 6000 mah LiPo battery to last as long.  Other rechargeable batteries such as NiCd are much worse and have a self-discharge rate of 10-15% per month. One time use batteries such as Alkaline or Lithium Ion have much longer shelf-life reaching into 5-10 years.
+* Using a LiPo battery would require a charging circuit, which would increase complexity and cost.
+* Charging the wall-ink device would require removing it from the wall for a number of hours while the batteries recharged.
+* Employees would have to visit each unit twice to charge the device; once to remove the device and charge it, and then again to reinstall the charged device.  This nearly doubles the labor cost in powering the devices.
 
 Why we chose to use simple Alkaline AA batteries
-# AA batteries are easily on hand and do not have to be special ordered
-# Lithium Ion batteries have a shelf-life of nearly a decade, but the current draw of our project drains the batteries in 1-2 years.  If you only update the screen once a day, Lithium Ion batteries would be a good idea.  You could probably get a decade of battery life this way.
-# Employees can visit each device once a year or less and install $0.75 in batteries.  For a once-a-year visit, it was not deemed worth it to visit each device twice to use rechargeable batteries.
-# Most electronic devices have a lifespan of 5-10 years at most.  The technology in the hardware simply becomes outdated after that time.  Assuming AA batteries are replaced every 1-2 years, the equipment cost of replacing the AA batteries for the device's lifetime would only be $4-$7.  An appropriately (over)sized LiPo battery to operate the device for a year would cost 2-3 times as much.
-# The 1000uF low leakage current electrolytic capacitor already made the case as thick as a AA battery.
+* AA batteries are easily on hand and do not have to be special ordered
+* Lithium Ion batteries have a shelf-life of nearly a decade, but the current draw of our project drains the batteries in 1-2 years.  If you only update the screen once a day, Lithium Ion batteries would be a good idea.  You could probably get a decade of battery life this way.
+* Employees can visit each device once a year or less and install $0.75 in batteries.  For a once-a-year visit, it was not deemed worth it to visit each device twice to use rechargeable batteries.
+* Most electronic devices have a lifespan of 5-10 years at most.  The technology in the hardware simply becomes outdated after that time.  Assuming AA batteries are replaced every 1-2 years, the equipment cost of replacing the AA batteries for the device's lifetime would only be $4-$7.  An appropriately (over)sized LiPo battery to operate the device for a year would cost 2-3 times as much.
+* The 1000uF low leakage current electrolytic capacitor already made the case as thick as a AA battery.
 
 For the ESP8266 to be on, it draws about 80ma.  When talking on the network, it draws 100-150ma.  Each time the ESP8266 boots and grabs an image from the wall-ink-server, it takes about 3-5 seconds depending on WiFi and DHCP negotiations.  When in [[Admin mode |Admin mode]], the wall-ink device will be constantly drawing 150ma or so.
-<br>
+
 If we ignore self-discharge, we found that we would get about 20,000 3-5 second updates with one set of Amazon AA batteries.  Realize that the amount of time for your device to download an image will depend on the speed of your WiFi network, your DHCP server, and your wall-ink web server.  The 20,000 update number was arrived at by repeatedly downloading an image on our equipment until the batteries failed.  If the screen is only updated once every 30 minutes between 6am and 10pm, that is roughly 28 updates per day.  At 20,000 updates on a set of batteries, that gives you nearly 2 years of operation. (The leakage current from the voltage regulator, the e-ink HAT, and the capacitors will only cut a few days off that number, and can be ignored.)  If we are updating the screen every 5 minutes all day and all night, that would be 288 updates in one day, which would result in only about 70 days of operation.  At that point, a rechargable LiPo battery might make sense, because the self-discharge over a 70 day period is only about 10-15% of the battery capacity.  If the screen were to only update once a day, then the 20,000 updates would last 54 years!  A Lithium Ion cell should last at least a decade and would be the right technology for that situation.
 
-==Deep sleep wake-up==
+# Deep sleep wake-up
 The ESP8266 has several sleep modes, but this project exclusively uses the "deep sleep" mode.  Deep sleep turns off the CPU and according to the data sheet, uses less than 10uA of power while in this mode.  This is perfect for running our e-ink device for long periods of time consuming very little power.  Only the RTC clock is running, decrementing a counter.  When the counter reaches "0", the RTC clock pulls GPIO16 low.  We use a 470 Ohm resistor between GPIO16 and RESET such that when the RTC clock reaches 0, it pulls RESET low and boots the CPU to run the project code once again.  At the end of the code, the deep sleep function is called again and the cycle continues. 
 
-==Voltage monitoring==
+# Voltage monitoring
 To have the ESP8266 monitor the voltage across its supply pins (3V3 and GND), the ADC pin, GPIO2, or Pin2 must be left floating.  With the ADC pin left floating, the ESP8266 can use that input internally to monitor the input voltage on 3V3.  Experience however, shows that the voltage values acquired by the internal monitoring of the supply voltage are not at all accurate, but are still useful since a change in supply voltage can be detected reliably.  Since the input voltage to the ESP8266 is regulated, the supply voltage will be constant for months or years on end, and then it will drop off quickly when the batteries are close to exhaustion. So for example, the supply voltage will read 3.05v for a year, and then it slowly decays down to 2.52v over the course of 3-4 weeks.  Eventually the the device stops checking in.  The idea would be to detect the downward slump in voltage as a "replace the batteries" event.  
 
 The input voltage to the circuit board from the at three AA batteries in series should be around 4.5v, but will be regulated down to 3.3v at the output of the HT7333.  For whatever reason, the ESP8266 rarely shows 3.3v coming out of the HT7333 when using the ADC to monitor the internal voltage. An experiment was conducted sampling over 50 ESP8266 chips using the same USB 5v as an input to a HT7333, and all of the ESP8266 chips responded with voltages ranging between 3.0v and 3.3v.  Using a standard volt meter, the output voltage of the HT7333 and the input voltage on all of these ESP8266 chips were actually 3.3v. 
 
-==User input==
+# User input
 There are two user input components on the wall-ink circuit, the reset button and the Admin-Run-Flash switch.
-===Reset button===
+## Reset button
 A simple push button is placed between RESET and GND with a 470pf capacitor for debouncing purposes.  Without this capacitor, a single push of the button could cause several resets to occur because of noise in the switch.  Using a deboucing capacitor commonplace when interfacing buttons with digital circuits.  Pushing the button between RESET and GND reboots the ESP8266.  If the device was in deep-sleep counting down, this forces the device to boot and run the firmware program immediately.
-===Admin-Run-Flash switch===
+## Admin-Run-Flash switch
 
-==Firmware update circuitry==
+# Firmware update circuitry
 
 
 
