@@ -10,7 +10,7 @@
 * [Admin mode](#admin-mode)
 * [WIFI connectivity](#wifi-connectivity)
 * [GET request](#get-request)
-* [Error reportin](#error-reporting)
+* [Error reporting](#error-reporting)
 * [Serial debugging](#serial-debugging)
 * [Battery saving measures](#battery-saving-measures)
 * [Why things are the way they are](#why-things-are-the-way-they-are)
