@@ -12,7 +12,7 @@ Many of these examples are bulk purchases for building 50-100 units.
 | 1 | 640x384, 7.5inch E-Ink display HAT | The firmware supports other sizes of screens, but there are only case CAD files for a 7.5 inch screen.  | https://www.waveshare.com/7.5inch-e-paper-hat.htm |
 | 1 | 6 Pin USB 2.0 to TTL UART Module Serial Converter CH340G Module STC 5V/3.3V | Any USB to Serial converter will work, but this style was designed to work with the 1x3 pitch pin header below.  | https://www.ebay.com/itm/322596456070 |
 | 1 | HT7333 3.3v voltage regulator in SOT-89 package | | https://www.ebay.com/itm/251146519807 |
-| 1 | Low leakage current 6.3v 1000uF capacitor |See discussion on use of low leakage capacitors under [[circuit#power-regulation|Power Regulation]] | https://www.mouser.com/ProductDetail/Nichicon/UKL0J102MPD |
+| 1 | Low leakage current 6.3v 1000uF capacitor |See discussion on use of low leakage capacitors under [power regulation](https://github.com/caedm/wall-ink/wiki/Circuit#power-regulation) | https://www.mouser.com/ProductDetail/Nichicon/UKL0J102MPD |
 | 1 | Low leakage current 16v 10uF capacitor | | https://www.mouser.com/ProductDetail/Nichicon/UKL1C100MDDANATD |
 | 1 | 470pF capacitor | | https://www.mouser.com/ProductDetail/594-K471K15X7RF53H5 |
 | 3 | 1/8 watt, 5mm spacing 10k Ohm resistor | | https://www.ebay.com/itm/251931248978 |
