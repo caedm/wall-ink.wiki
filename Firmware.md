@@ -159,7 +159,7 @@ After the Wall-Ink display connects to wifi, it makes an http GET request that l
 When there is an error, it is saved to RTC memory and reported next time the device checks in. The error codes are then logged to ```www/log.txt``` The key is at https://github.com/caedm/wall-ink/blob/master/stream_screen/error_codes.txt
 
 # Serial debugging
-When the device is in [[admin mode]], there is an option to enable [[Admin-mode#debug-mode|serial debugging]]. When this option is enabled, you can use a USB to Serial adapter to connect to the device at 115200 baud to get some debug information from it.
+When the device is in [[admin mode]], there is an option to enable [debug mode](https://github.com/caedm/wall-ink/wiki/Admin-mode#debug-mode-1). When this option is enabled, you can use a USB to Serial adapter to connect to the device at 115200 baud to get some debug information from it.
 
 # Battery saving measures
 Several Battery saving measures have been taken. Here are a few:
