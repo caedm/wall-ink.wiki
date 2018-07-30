@@ -33,4 +33,4 @@ Many of these examples are bulk purchases for building 50-100 units.
 | 1 | Printed circuit board | | Use provided gerber files and have the boards made at a place such as jlcpcb.com, elecrow.com, or oshpark.com |
 | 1 | Case back / mounting bracket | | Use provided CAD files and 3D print |
 | 1 | Case front / circuit board mount / battery holder | | Use provided CAD files and 3D print |
-| 1 | Faceplate | | TBD |
+| 1 | Faceplate | | Use provided CAD files and 3D print, or have them milled for more visually-appealing effect |
