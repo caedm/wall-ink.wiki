@@ -124,7 +124,7 @@ This is a hash of the last image to have been downloaded and displayed to the sc
 This is the last unreported error to have occurred. It will upload this next time it contacts the server, and then reset the value to 0.
 
 # EEPROM
-The EEPROM is persists even when power is disconnected, but has a limited number of reads & writes. This makes it optimal for saving things such as settings. Options set while in admin mode get stored here.
+The EEPROM is persists even when power is disconnected or the device is flashed, but has a limited number of reads & writes. This makes it optimal for saving things such as settings. Options set while in admin mode get stored here.
 #### wifiProfile1Active
 A boolean which stores information about whether the 2nd wifi profile is active. This currently does nothing.
 #### baseURL
