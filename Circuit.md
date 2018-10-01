@@ -1,7 +1,7 @@
 <img src="https://i.imgur.com/bR7Etyk.png" height="350">
 
 # Screen and screen hat
-The screen is a 640x384 pixel e-ink dispay from either "Good Display" or "Waveshare".  They
+The screen is a 640x384 pixel e-ink dispay from either "Good Display" or "Waveshare".
 
 # ESP8266
 
