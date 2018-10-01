@@ -1,7 +1,10 @@
 ## Settings for the device database
-#### deviceDatabaseServer
+#### deviceDatabaseServer  
+Hostname of where the device database is stored
 #### deviceDatabaseUsername
+Username used to access device database
 #### deviceDatabasePassword
+Password used to access device database
 
 ## Settings for the example_plugin
 #### example_pluginCalendarDisplayUrl
