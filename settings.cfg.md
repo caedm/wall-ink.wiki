@@ -1,5 +1,3 @@
-# Settings in settings.cfg
-
 ## Settings for the device database
 #### deviceDatabaseServer
 #### deviceDatabaseUsername
