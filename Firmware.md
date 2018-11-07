@@ -34,7 +34,7 @@ Go to ```Sketch -> Include Library -> Add .ZIP Library``` and add the GxEPD libr
 
 Go to ```Sketch -> Include Library -> Manage Libraries``` and add the ```Adafruit GFX Library```
 
-Go to ```File -> Preferences``` and paste ```pre>http://arduino.esp8266.com/stable/package_esp8266com_index.json</pre>``` into the ```Additional Board Manager URLs``` field and hit 'okay'
+Go to ```File -> Preferences``` and paste ```http://arduino.esp8266.com/stable/package_esp8266com_index.json``` into the ```Additional Board Manager URLs``` field and hit 'okay'
 
 Go to ```Tools -> Board: -> Boards Manager``` and search for ESP8266; install version 2.3.0 ```As of Feb 07, 2018, version 2.4.0 breaks this sketch```
 
