@@ -1,5 +1,9 @@
+## Inaccuracies in sleep time
 The RTC Timer in the esp8266 is not incredibly accurate.  If an esp8266 is instructed to sleep for the exact number of milliseconds needed for it to be powered down for 30 minutes, it will not wake up exactly a half hour later.  The exact time it is in deep sleep will vary according to supply voltage, temperature, and seemingly the particular processor.  
 
+## Clock skew and fudge factor
 For the purposes of this project, it was desirable for all wall-ink devices to sleep for an exact amount of time and all wake-up near simultaneously and update their screens enterprise wide.  The original purpose of the devices was to display room schedules.  The plugins based on the general scheduler plugin all update their screens at 28 and 58 past the hour, to allow for the next meeting to be displayed on the screen before the actual meeting starts.  If this update is 3 minutes late rather than 2 minutes early, the information is less useful.
 
 At first, a typical "fudge factor" was discovered.  Multiplying the number of milliseconds to sleep times a measured "fudge factor" allowed a relatively close approximation that usually put the device within an acceptable time frame for checking in on time.  Each time the wall-ink device gets an image from the wall-ink-server it receives the current time on the wall-ink-server.  It compares the actual server time from what the device believes to be the current time, and adjusts it's new "fudge factor" to approximate a better guess.  The firmware only allows for a couple of seconds of adjustment with each check-in to make sure a rapid swing in correction will not occur from one stray time measurement point.  If dozens of wall-ink devices are sitting within view of each other, on the first boot after RTC memory is cleared, they will check in within 10-20 seconds or so.  If allowed to run for days or weeks, they will all check in near simultaneously.
+
+## Sleeping overnight
