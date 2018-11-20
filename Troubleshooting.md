@@ -1,3 +1,3 @@
 # Firmware issues
 ### Flashing the device doesn't change the password
-The wifi passwords and image key are stored in the EEPROM memory. This memory persists across flashes. To reset the EEPROM memory, you can run the ESP8266 ```eeprom_clear``` sketch. This sketch can be found in the Arduino IDE under ```file -> Examples -> Examples for Generic ESP8266 Module -> EEPROM -> eeprom_clear```. After flashing this sketch and running it once, flash the ESP8266 with the wall-ink firmware.
+Admin mode settings are stored in the EEPROM.  Flashing the firmware will not clear these settings.  To clear the EEPROM, follow the [EEPROM clearing instructions](https://github.com/caedm/wall-ink/wiki/Wall-ink-Memory#flashing-the-device-doesnt-clear-the-eeprom).
