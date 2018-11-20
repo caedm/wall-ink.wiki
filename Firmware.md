@@ -88,7 +88,7 @@ The shortest the ESP8266 will try to deep sleep for at a time, in seconds.
 #### INITIAL_CRASH_SLEEP_SECONDS
 The number of seconds the ESP8266 waits after the first crash before trying again. This number actually gets multiplied by 4, so a value of 15 really means 60.
 #### INITIAL_DRIFT_SECONDS
-The number of seconds the ESP8266 adds to its sleep time by default to adjust for time drift in the RTC. This doesn't matter too much, because the ESP8266 will adapt this value as it runs. Note that this time drift compensation won't work well for sleep times of more than a few hours.
+The number of seconds the ESP8266 adds to its sleep time by default to adjust for [time drift in the RTC](https://github.com/caedm/wall-ink/wiki/Sleeping-and-clock-skew#clock-skew-and-fudge-factor). This doesn't matter too much, because the ESP8266 will adapt this value as it runs. Note that this time drift compensation won't work well for sleep times of more than a few hours.
 #### ADMIN_PASSWORD
 This is the password you'll need if you want to connect to the device when it is in admin mode
 #### DEFAULT_IMAGE_KEY
@@ -105,7 +105,7 @@ This is the next time the ESP8266 plans on waking, in Unix time
 #### elapsedTime
 This is the estimated amount of time the ESP8266 thinks has elapsed since it started sleeping
 #### driftSeconds
-This is the number of seconds added to the sleep time to account for time drift in the RTC.
+This is the number of seconds added to the sleep time to account for [time drift in the RTC](https://github.com/caedm/wall-ink/wiki/Sleeping-and-clock-skew#clock-skew-and-fudge-factor).
 #### crashSleepSeconds
 This is the number of seconds the ESP8266 will sleep for after a crash. It is multplied by 4 before each sleep cycle, but will never be allowed to exceed 1 day.
 #### channel
