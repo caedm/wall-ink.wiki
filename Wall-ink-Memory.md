@@ -11,7 +11,7 @@ There is nearly 80kB of RAM on an esp8266, but there is only about 40-50 kB avai
 ### EEPROM
 The EEPROM is actually a small portion of the Flash memory that the esp8266 makes available during execution of the sketch to read and write from.  It can be written to and cleared from within the sketch, or firmware code.  This is where all of the settings in Admin mode are stored, such as WiFi passwords, the URL of the wall-ink-server to attach to, the image key, etc.  The EEPROM should be used sparingly since this type of memory does wear out after many uses.  This is not a place to store data that will change several times a day or it will burn out the memory.
 
-#### Flashing the device doesn't change the password
+#### Flashing the device doesn't clear the EEPROM!
 The wifi passwords and image key are stored in the EEPROM memory. This memory persists across flashes. To reset the EEPROM memory, you can run the ESP8266 ```eeprom_clear``` sketch. This sketch can be found in the Arduino IDE under ```file -> Examples -> Examples for Generic ESP8266 Module -> EEPROM -> eeprom_clear```. After flashing this sketch and running it once, flash the ESP8266 with the wall-ink firmware.
 
 ### RTC Memory
