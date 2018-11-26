@@ -59,7 +59,7 @@ A simple push button is placed between RESET and GND with a 470pf capacitor for 
 
 ## Firmware update circuitry
 
-There is a single 2.54mm, 3-pin, right angle header on the board bent to a 45 degree angle  to interface with a USB interface.  (See [[partslist]] for more details.)
+There is a single 2.54mm, 3-pin, right angle header on the board bent to a 45 degree angle  to interface with a USB interface.   The 3-in header is used to plug in a 6 Pin USB 2.0 to TTL UART Module Serial Converter CH340G Module.   (See the [[partslist]] for more details on these parts.)  The three pins are receive, transmit and ground, (Rx, Tx, GND.)
 
 
 
