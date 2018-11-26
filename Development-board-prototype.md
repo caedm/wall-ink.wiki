@@ -21,5 +21,5 @@ The image below shows all of the minimum parts hooked together to make a wall-in
 | -------- | ----------------- | ------------------------ | ---------------- |
 | 1        | ESP8266 (ESP-12) development board |         |                  |
 | 1        | 7.5 inch Waveshare e-ink screen |            |                  |
-| 1        | A couple of wires, a SPST switch, and a 470 Ohm resistor | You can see in the picture directly above, I didn't bother using a switch, and just held the resistor on the wire for a few seconds to access [[Admin mode]].  This resistor, switch, and the wire is only needed to access Admin mode. | |
+| 1        | A couple of wires, a SPST switch, and a 470 Ohm resistor | You can see in the picture directly above, I didn't bother using a switch, and just held the resistor on the wire for a few seconds to access [[Admin mode]].  This resistor, switch, and the wire are only needed to access Admin mode. | |
 | 1        | Micro USB cable   | Used to both power the development board and used to flash the firmware onto the ESP8266 through the Arduino IDE on a PC. | |
