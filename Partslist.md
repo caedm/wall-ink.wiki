@@ -22,7 +22,7 @@ Many of these examples are bulk purchases for building 50-100 units.
 | 1 | 6x6x14.5mm Right Angle 2 Pin Momentary Tactile Tact Push Button Switch | | https://www.ebay.com/itm/182286331698 |
 | 1 | Micro JST PH 2.0 2Pin Right-Angle Socket Male and Connector Female w./ wire | | https://www.ebay.com/itm/202013987748 |
 | 1 | JST-PH 2.0mm Pitch 8-Pin Male Right Angle Connector Shrouded Header Socket | | https://www.ebay.com/itm/181705655724 |
-| 1 | JST_PH 2.0mm Pitch 8-pin double end female cable | | https://www.ebay.com/itm/192369804646 |
+| 1 | JST_PH 2.0mm Pitch 8-pin double end female cable | This cable type was selected to match the connector already in use on the Waveshare board | https://www.ebay.com/itm/192369804646 |
 | 2 | Battery conversion plate (Contains a positive and negative battery terminal on one piece of metal) | Plates from different manufacturers may be different widths, make sure your 3d printed battery modules match the width of your conversion plates and terminal clips.  | https://www.ebay.com/itm/113014203825 |
 | 1 pair | One positive battery terminal and one negative battery terminal | | https://www.amazon.com/VNDEFUL-Battery-Positive-Negative-Conversion/dp/B072379C1R/ |
 | 2 | M2 x 6mm Black Phillips Cross Pan Head Self Tapping Electronic Screws | | https://www.ebay.com/itm/182563734073 |
