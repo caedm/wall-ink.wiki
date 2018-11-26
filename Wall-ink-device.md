@@ -17,4 +17,5 @@ The circuit board houses the esp8266 and it's supporting circuit.  The electroni
 
 <img src="https://i.imgur.com/FAiOSuN.png" width="500">
 
-*
+### Soldering
+* Since the parts count on the board is relatively low, it seems to be fastest to hand solder all joints.  It did not seem to save any time using solder paste and an oven on the surface mount parts.  If the device were to be mass produced, it would then make sense to make a different version of the board that was entirely surface mount.  Since the original purpose of the project was to produce less than 100 units for production, we used through-hole hand soldered PCBs.  It took one person 3 days to carefully hand-solder 50 boards.
