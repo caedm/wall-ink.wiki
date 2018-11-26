@@ -6,8 +6,10 @@ There is also some support for the 4.2" 400x300 pixel Waveshare display. The wal
 It may be in your best interest to build a [[development board prototype]] before going to all the effort of building a full wall-ink device.  This will allow you to test all of the software and do a proof of concept exercise before building the full device.
 <img src="https://i.imgur.com/OLuOBQk.png" width="400">
 
-## Circuit board
+## Printed Circuit board
 <img src="https://i.imgur.com/NRoH0lM.png" width="500">
+
+The circuit board houses the esp8266 and it's supporting circuit.  The electronics to drive the display are on a separate board sourced from Waveshare.  There is a notch in the PCB for the 1000uF capacitor so it will fit in the case.  See the [parts list](https://github.com/caedm/wall-ink/wiki/Partslist) for full details of each part on the board.
 
 ### Fabricating the PCB
 * Download the file "outputs.zip" gerber file from the [http://github/caedm/wall-ink] electronics folder and do NOT unzip it.  Upload this zip file to your favorite PCB manufacturer to have the boards made.  The Eagle PCB files are also available in the electronics folder if you want to make any changes to the board and create your own gerber files.
