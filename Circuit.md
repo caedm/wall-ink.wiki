@@ -49,7 +49,7 @@ The input voltage to the circuit board from the at three AA batteries in series 
 ## User input
 There are two user input components on the wall-ink circuit, the reset button and the Admin-Run-Flash switch.
 ### Reset button
-A simple push button is placed between RESET and GND with a 470pf capacitor for debouncing purposes.  Without this capacitor, a single push of the button could cause several resets to occur because of noise in the switch.  Using a deboucing capacitor commonplace when interfacing buttons with digital circuits.  Pushing the button between RESET and GND reboots the ESP8266.  If the device was in deep-sleep counting down, this forces the device to boot and run the firmware program immediately.
+A simple push button is placed between RESET and GND with a 470pf capacitor for debouncing purposes.  Without this capacitor, a single push of the button could cause several resets to occur because of noise in the switch.  Using a deboucing capacitor is commonplace when interfacing buttons with digital circuits.  Pushing the button between RESET and GND reboots the ESP8266.  If the device was in deep-sleep counting down, this forces the device to boot and run the firmware program immediately.
 ### Admin-Run-Flash switch
 **"Run" mode** is the standard mode that runs the sketch that fetches an image and displays the image to the e-ink screen.  When in the "Run" mode, the Admin-Run-Flash switch is not consuming any power.  This is how the switch should be left to prolong battery life.
 
