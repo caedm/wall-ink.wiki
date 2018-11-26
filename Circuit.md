@@ -2,7 +2,7 @@
 
 # Screen and screen hat
 
-The 7.5" 640x384 pixel e-ink display from either "Good Display" or "Waveshare" is fully supported.  The case, firmware and server side software is designed to fully support this setup.   There is also some support for the 4.2" 400x300 pixel Waveshare display. The wall-ink-server can handle the 400x300 resolution, as can the firmware.  Some server plugins can also handle almost any size display, but the firmware may require some modification.  The general scheduler plugins only have included layouts for 640x384 and 400x300 displays.  There are no included 3d case designs for any screen size other than the 7.5" display.
+The 7.5" 640x384 pixel e-ink display from either "Good Display" or "Waveshare" is fully supported.  The case, firmware and server side software is designed to fully support this setup.   Other sizes are possible, but would require some code modification and a new case to be designed.
 
 # ESP8266
 
