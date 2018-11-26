@@ -28,7 +28,7 @@ The image key is used to prevent a man in the middle attack on the images presen
 Enable and disable [debug mode](Admin-mode#debug-mode-1).
 
 # Debug mode
-Debug mode turns on the serial port at 115200 baud for debugging purposes.  Errors and other information are reported to the serial port.  The serial port on a [[development board prototype]] is accessed via the USB port, on a [[wall-ink device]], you will need to attach a USB to serial adapter.
+Debug mode turns on the serial port at 115200 baud for debugging purposes.  Errors and other information are reported to the serial port.  The serial port on a [[development board prototype]] is accessed via the USB port, on a [[7.5" wall-ink device]], you will need to attach a USB to serial adapter.
 Notice that the screen will display a banner over the image to remind the user that debug mode is active. 
  
 <img src="https://i.imgur.com/NXRb06m.png">
