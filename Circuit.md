@@ -51,6 +51,11 @@ There are two user input components on the wall-ink circuit, the reset button an
 ### Reset button
 A simple push button is placed between RESET and GND with a 470pf capacitor for debouncing purposes.  Without this capacitor, a single push of the button could cause several resets to occur because of noise in the switch.  Using a deboucing capacitor commonplace when interfacing buttons with digital circuits.  Pushing the button between RESET and GND reboots the ESP8266.  If the device was in deep-sleep counting down, this forces the device to boot and run the firmware program immediately.
 ### Admin-Run-Flash switch
+"Run" mode is the standard mode that runs the sketch that fetches an image and displays the image to the e-ink screen.  When in the "Run" mode, the Admin-Run-Flash switch is not consuming any power.  This is how the switch should be left to prolong battery life.
+
+["Admin"](https://github.com/caedm/wall-ink/wiki/Admin-mode) mode  is used to update settings in the [EEPROM](https://github.com/caedm/wall-ink/wiki/Wall-ink-Memory#eeprom).  Admin mode consumes a great deal of power since the ESP8266 is placed into WiFi hotspot mode, and also GPIO4 is pulled to ground through a 470 Ohm resistor.
+
+"Flash" mode is used to update a new sketch to the flash memory on the ESP8266.  Putting the device in flash mode consumes a considerable amount of battery power since there is a direct path from +3v3 to ground through the 10K Ohm and 470 Ohm resistor used to pull GPIO0 low for flashing.  
 
 ## Firmware update circuitry
 
