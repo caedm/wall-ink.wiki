@@ -1,4 +1,4 @@
-## Circuit
+## Eagle Circuit
 <img src="https://i.imgur.com/yiEXq9H.png" width="800">
 
 The eagle files for the circuit are included in the files here on github.  The circuit is relatively simple, but was thoroughly researched and implemented correctly to include all necessary power regulation and filtering to make the device reliable.  The parts used were chosen to make the device inexpensive, yet reliable and long lasting.  See the discussion for each part of the circuit for details.
@@ -10,6 +10,7 @@ The 7.5" 640x384 pixel e-ink display from either "Good Display" or "Waveshare" i
 <img src="https://i.imgur.com/bR7Etyk.png" height="350">
 
 ## ESP8266
+The ESP8266 was chosen specifically for this project because of its low power, low cost and relatively high reliability.  The ESP32 was considered, but consumes more power when operating the WiFi, and also has a bug that sometimes causes the ESP32 to hang on boot.  Since this project requires the micro controller to be rebooted many times a day (2-4 times an hour) in a remote location, it was not desirable to deal with a chip that locks up a couple times a week and requires someone to go out and reboot it manually.  Since the ESP8266 is easier to solder, boots reliably, and consumes less power, and connects to WiFi, it was the easy winner.
 
 ## Power regulation
 The HT7333 was chosen for it's low dropout voltage, low quiescent current, and low cost.  It can handle up to 500mW of power consumption, which is well within the several-hundred milliamp current spikes that the ESP8266 can draw when using WiFi.  Dropout voltage is around 90mV, which means the HT7333 only needs 90mV over 3.3v to hold its output at 3.3v.  The quiescent current is around 4uA, which means that the supply batteries can be left plugged in for years without the voltage regulator draining the batteries.  The HT7333 can handle a maximum voltage of 12v (DC).
