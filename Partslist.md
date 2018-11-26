@@ -24,7 +24,7 @@ Many of these examples are bulk purchases for building 50-100 units.
 | 1 | JST-PH 2.0mm Pitch 8-Pin Male Right Angle Connector Shrouded Header Socket | | https://www.ebay.com/itm/181705655724 |
 | 1 | JST_PH 2.0mm Pitch 8-pin double end female cable | This cable type was selected to match the connector already in use on the Waveshare board | https://www.ebay.com/itm/192369804646 |
 | 2 | Battery conversion plate (Contains a positive and negative battery terminal on one piece of metal) | Plates from different manufacturers may be different widths, make sure your 3d printed battery modules match the width of your conversion plates and terminal clips.  | https://www.ebay.com/itm/113014203825 |
-| 1 pair | One positive battery terminal and one negative battery terminal | | https://www.amazon.com/VNDEFUL-Battery-Positive-Negative-Conversion/dp/B072379C1R/ |
+| 1 pair | One positive battery terminal and one negative battery terminal | Do note that not all battery terminals are exactly the same size.  Make sure to match the size of your battery terminals to the case that you 3D print.  You may need to alter the 3D print model to match your terminals. | https://www.amazon.com/VNDEFUL-Battery-Positive-Negative-Conversion/dp/B072379C1R/ |
 | 2 | M2 x 6mm Black Phillips Cross Pan Head Self Tapping Electronic Screws | | https://www.ebay.com/itm/182563734073 |
 | 4 | M2 x 4mm Black PHillips Cross Pan Head Self Tapping Electronic Screws | | https://www.ebay.com/itm/182563732464 |
 ## Custom built parts
