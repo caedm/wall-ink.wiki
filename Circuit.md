@@ -59,5 +59,7 @@ A simple push button is placed between RESET and GND with a 470pf capacitor for 
 
 ## Firmware update circuitry
 
+There is a single 2.54mm, 3-pin, right angle header on the board bent to a 45 degree angle  to interface with a USB interface.  (See [[partslist]] for more details.)
+
 
 
