@@ -31,23 +31,41 @@ If the WiFi signal is below a threshold set in the firmware code, the firmware w
 An "error 404" means that the URL requested by the wall-ink device was not found by the web server.  
 
 # Manually check the operation of the get_image.php script
-Check the "Base URL" in the [Admin mode](https://github.com/caedm/wall-ink/wiki/Admin-mode) on the wall-ink device to verify the device is accessing the correct server and URL.  Try accessing the Base URL from a standard web browser and see if it is able to download the "wink" file.  
+Check the "Base URL" in the [Admin mode](https://github.com/caedm/wall-ink/wiki/Admin-mode) on the wall-ink device to verify the device is accessing the correct server and URL.  Try accessing the full URL from a standard web browser and see if it is able to download the "wink" file.  
 
-# Base URL
+# Base URL and Full server URL
+The base URL is the location on the wall-ink server where the get_image.php script is located.  It should be in the following format:
 
-The Base URL should be in the following format:
-http://my.server.com/get_image.php?mac_address=68C63A87446E&layout=30&scheduling_system=4&resource_id=error&firmware=9.9&error=0&voltage=3.12&width=640&height=384
+http://my.server.com/get_image.php
 
-## http://
+### http://
 The esp8266 does not handle secure https, so there is no need to include https in the URL.  Http:// is all that is necessary.
 
-## my.server.com
+### my.server.com
 This is the name of the web server that is running the wall-ink-server software.
 
-## get_image.php
-Get_image.php is the script that runs the plugins and returns a "wink" file for the wall-ink device to display.  It is located in the root of the web space on the wall-ink-server.
+### get_image.php
+Get_image.php is the script that runs the plugins and returns a "wink" file for the wall-ink device to display.  By default, it is located in the root of the web space on the wall-ink-server.
 
-## mac_address
+## Full server URL with parameters
+
+The full server URL should be the "Base URL" as specified in the Admin mode console, followed by the necessary parameters in the following format:
+
+http://my.server.com/get_image.php?mac_address=68C63A87446E&layout=30&scheduling_system=4&resource_id=error&firmware=9.9&error=0&voltage=3.12&width=640&height=384
+
+
+
+### mac_address
 The mac_address is passed to the get_image.php script so the wall-ink-server knows which device is checking in and requesting an image to display.
+
+### layout
+Plugins may have several layouts.  Layouts contain different formatting options and different sleep durations. The names of the layouts are particular to each plugin.
+
+### scheduling_system
+The scheduling_system parameter is the name of the plugin used to create an image for this device.
+
+### resource_id
+The resource_id is the id used with the selected plugin to find the data to be displayed for the particular device checking in.  For instance, if device checking in had a mac_address of ABCDE1234567  
+
 
 # Nagios monitoring
