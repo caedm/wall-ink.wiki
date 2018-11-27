@@ -69,8 +69,3 @@ This is the voltage of the wall-ink device as reported by the esp8266. The volta
 
 #### width and height
 Each wall-ink device has the width and height of it's screen stored in it's firmware.  Width and height is measured in pixels.  Some plugins are able to dynamically resize images based on these parameters passed in.  These parameters are updated in the device manager database each time a device checks in.
-
-
-
-
-# Nagios monitoring
