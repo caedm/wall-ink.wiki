@@ -5,7 +5,7 @@ Admin mode settings are stored in the EEPROM.  Flashing the firmware will not cl
 # Device connection errors
 These errors occur when the wall-ink device is unable to establish a WiFi connection and establish communication with the server.
 #### "Error connecting to server"
-This error occurs when the wall-ink device has established a WiFi connection, but the server specified is not communicating for some reason.  You may have a bad base URL specified. The web server may be down.  There may also be a problem with a plugin or other php code that causing the wall-ink-server to crash.  Verify the Base URL in Admin mode, and the operation of the full URL get_image.php script manually from a web browser.  Turning on [debug mode](https://github.com/caedm/wall-ink-server/wiki/Troubleshooting#wall-ink-server-debug-mode) on the wall-ink-server may help identify the problem if it is in the wall-ink-server code.
+This error occurs when the wall-ink device has established a WiFi connection, but the server specified is not communicating for some reason.  You may have a bad base URL specified. The web server may be down.  There may also be a problem with a plugin or other php code that causing the wall-ink-server to crash.  Verify the Base URL in [Admin mode](https://github.com/caedm/wall-ink/wiki/Admin-mode), and the operation of the full URL get_image.php script manually from a web browser.  Turning on [debug mode](https://github.com/caedm/wall-ink-server/wiki/Troubleshooting#wall-ink-server-debug-mode) on the wall-ink-server may help identify the problem if it is in the wall-ink-server code.
 
 #### "WiFi connection failed"
 
@@ -35,7 +35,7 @@ Check the "Base URL" in the [Admin mode](https://github.com/caedm/wall-ink/wiki/
 
 To check the operation of the get_image.php script, pass a full URL to it.  If the server is working properly, it should return a <mac_address>.wink file in return, where <mac_address> is the MAC address specified in the full URL passed to get_image.php.  Download the wink file and check it's contents.  It should be binary data with no text found in it.  If there are uncaught php errors, get_image.php may prepend these text errors at the beginning of the wink file.  This text added at the beginning of the file will not allow the wall-ink device to display the image because the formatting is incorrect.
 
-## Base URL and Full server URL
+## Base URL
 The base URL is the location on the wall-ink server where the get_image.php script is located.  It is stored in the EEPROM of the wall-ink device.  It is set in the Admin mode console of the device, and will also be set by flashing the device IF the EEPROM has been cleared prior to flashing.  The base URL should be in the following format:
 
 http://my.server.com/get_image.php
