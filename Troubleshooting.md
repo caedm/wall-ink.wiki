@@ -33,6 +33,8 @@ An "error 404" means that the URL requested by the wall-ink device was not found
 # Manually check the operation of the get_image.php script
 Check the "Base URL" in the [Admin mode](https://github.com/caedm/wall-ink/wiki/Admin-mode) on the wall-ink device to verify the device is accessing the correct server and URL.  Try accessing the "full URL" from a standard web browser and see if it is able to download the "wink" file.  
 
+To check the operation of the get_image.php script, pass a full URL to it.  If the server is working properly, it should return a <mac_address>.wink file in return, where <mac_address> is the MAC address specified in the full URL passed to get_image.php.  Download the wink file and check it's contents.  It should be binary data with no text found in it.  If there are uncaught php errors, get_image.php may prepend these text errors at the beginning of the wink file.  This text added at the beginning of the file will not allow the wall-ink device to display the image because the formatting is incorrect.
+
 ## Base URL and Full server URL
 The base URL is the location on the wall-ink server where the get_image.php script is located.  It is stored in the EEPROM of the wall-ink device.  It is set in the Admin mode console of the device, and will also be set by flashing the device IF the EEPROM has been cleared prior to flashing.  The base URL should be in the following format:
 
