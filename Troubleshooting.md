@@ -2,7 +2,7 @@
 #### Flashing the device doesn't change the password
 Admin mode settings are stored in the EEPROM.  Flashing the firmware will not clear these settings.  To clear the EEPROM, follow the [EEPROM clearing instructions](https://github.com/caedm/wall-ink/wiki/Wall-ink-Memory#flashing-the-device-doesnt-clear-the-eeprom).
 # Wall-ink device run-time errors
-The wall-ink device sketch is programmed to display some errors to the e-ink screen.  These errors have been broken down into two groups; Device connection errors and data transmission and security errors.
+The wall-ink device sketch is programmed to display some errors to the e-ink screen.  These errors have been broken down into two groups; Device connection errors and data transmission, handling, and security errors.
 ### Device connection errors
 Device connection errors occur when the wall-ink device is unable to establish a WiFi connection and establish communication with the server.
 #### "Error connecting to server"
@@ -15,7 +15,7 @@ The wall-ink device is experiencing general WiFi connection issues.
 If the WiFi signal is below a threshold set in the firmware code, the firmware will throw this error and exit.
 
 
-### Data transmission and security errors
+### Data transmission, handling, and security errors
 
 #### "Time data or password failed verification test"
 The header of the [wink file](https://github.com/caedm/wall-ink-server/wiki/Wall-ink-image-formats-and-image-handling#wink-file-format) was somehow altered or damaged in transit, or the [image key on the wall-ink device](https://github.com/caedm/wall-ink/wiki/Admin-mode#image-key) does not match the [image key on the server](https://github.com/caedm/wall-ink-server/wiki/Settings.cfg#imagekey). See the article on [image security](https://github.com/caedm/wall-ink-server/wiki/Security-considerations#image-security) for more information.
