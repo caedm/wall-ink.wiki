@@ -53,8 +53,6 @@ The full server URL should be the "Base URL" as specified in the Admin mode cons
 
 http://my.server.com/get_image.php?mac_address=68C63A87446E&layout=30&scheduling_system=4&resource_id=error&firmware=9.9&error=0&voltage=3.12&width=640&height=384
 
-
-
 #### mac_address
 The mac_address is passed to the get_image.php script so the wall-ink-server knows which device is checking in and requesting an image to display.
 
@@ -65,7 +63,10 @@ Plugins may have several layouts.  Layouts contain different formatting options 
 The scheduling_system parameter is the name of the plugin used to create an image for this device.
 
 #### resource_id
-The resource_id is the id used with the selected plugin to find the data to be displayed for the particular device checking in.  For instance, if device checking in had a mac_address of ABCDE1234567  
+The resource_id is the id used with the selected plugin to specify which data is used to create the image for the specific device checking in.  For instance, for the google calendar plugin, the resource_id specifies which google calendar to get the schedule for.  In the booked plugin, the resource_id specifies which booked resource schedule to query.  With the static_images plugin, the resource_id specifies which folder of images to display.  The resource_id might be numbers or letters depending on the plugin selected.
+
+#### firmware
+The firmware parameter is passed from the wall-ink device to the server.  This is used in the device manager to keep track of which devices are running various version of the firmware.  Each time a wall-ink device checks in, if the firmware version has changed, it will be updated in the device manager.  It may be useful when manually checking the full server URL of a real device from a web browser for testing purposes to use a "fake" firmware number to help identify that it is your browser contacting the server and not a device.  The Nagios script that verifies operation of the get_image.php script uses the firmware version "nagios".
 
 
 # Nagios monitoring
