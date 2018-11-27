@@ -5,7 +5,7 @@ Admin mode settings are stored in the EEPROM.  Flashing the firmware will not cl
 # Device connection errors
 These errors occur when the wall-ink device is unable to establish a WiFi connection and establish communication with the server.
 #### "Error connecting to server"
-This error occurs when the wall-ink device has established a WiFi connection, but the server specified is not communicating for some reason.  You may have a bad base URL specified. The web server may be down.  There may also be a problem with a plugin or other php code that causing the wall-ink-server to crash.  Verify the Base URL in [Admin mode](https://github.com/caedm/wall-ink/wiki/Admin-mode), and the operation of the full URL get_image.php script manually from a web browser.  Turning on [debug mode](https://github.com/caedm/wall-ink-server/wiki/Troubleshooting#wall-ink-server-debug-mode) on the wall-ink-server may help identify the problem if it is in the wall-ink-server code.
+This error occurs when the wall-ink device has established a WiFi connection, but the server specified is not communicating for some reason.  You may have a bad base URL specified. The web server may be down.  There may also be a problem with a plugin or other php code that causing the wall-ink-server to crash.  Verify the [Base URL](https://github.com/caedm/wall-ink/wiki/Troubleshooting#base-url) in [Admin mode](https://github.com/caedm/wall-ink/wiki/Admin-mode), and the operation of the [full URL] get_image.php script manually from a web browser.  Turning on [debug mode](https://github.com/caedm/wall-ink-server/wiki/Troubleshooting#wall-ink-server-debug-mode) on the wall-ink-server may help identify the problem if it is in the wall-ink-server code.
 
 #### "WiFi connection failed"
 
