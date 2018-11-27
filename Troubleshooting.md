@@ -26,6 +26,7 @@ If the WiFi signal is below a threshold set in the firmware code, the firmware w
 #### "Image failed verification test"
 
 #### "File too small or not found"
+The get_image.php script builds an image based on the MAC address passed to it.  Get_image.php creates a "wink file" in the ```image_data``` folder.  It will be named <mac_address>.wink, where <mac_address> is the MAC address of the wall-ink-device.  If this file is missing, or 0 bytes, there is a problem with the wall-ink-server generating the image.  Turn on wall-ink-server [debugging](https://github.com/caedm/wall-ink-server/wiki/Troubleshooting#wall-ink-server-debug-mode) and  [manually check the operation of the get_image.php script](https://github.com/caedm/wall-ink-server/wiki/get_image.php#manually-check-the-operation-of-the-get_imagephp-script) from a web browser.
 
 #### "Error:404"
 An "error 404" means that the URL requested by the wall-ink device was not found by the web server.  
