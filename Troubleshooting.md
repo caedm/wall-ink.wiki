@@ -1,8 +1,8 @@
 # Firmware issues
 #### Flashing the device doesn't change the password
 Admin mode settings are stored in the EEPROM.  Flashing the firmware will not clear these settings.  To clear the EEPROM, follow the [EEPROM clearing instructions](https://github.com/caedm/wall-ink/wiki/Wall-ink-Memory#flashing-the-device-doesnt-clear-the-eeprom).
-# Wall-ink firmware errors
-The wall-ink device firmware can display errors to the e-ink screen if the specific error experienced is handled in the firmware.  There errors have been broken down into two groups; Device connection errors and data transmission and security errors.
+# Wall-ink device run-time errors
+The wall-ink device sketch is programmed to display some errors to the e-ink screen.  These errors have been broken down into two groups; Device connection errors and data transmission and security errors.
 ## Device connection errors
 Device connection errors occur when the wall-ink device is unable to establish a WiFi connection and establish communication with the server.
 #### "Error connecting to server"
