@@ -59,5 +59,16 @@ The mac_address is passed to the get_image.php script so the wall-ink-server kno
 #### firmware
 The firmware parameter is passed from the wall-ink device to the server.  This is used in the device manager to keep track of which devices are running various version of the firmware.  Each time a wall-ink device checks in, if the firmware version has changed, it will be updated in the device manager.  It may be useful when manually checking the full server URL of a real device from a web browser for testing purposes to use a "fake" firmware number to help identify that it is your browser contacting the server and not a device.  The Nagios script that verifies operation of the get_image.php script uses the firmware version "nagios".
 
+#### error
+If a wall-ink device experiences an error, it stores the error code in its RTC memory.  The next time the device checks in successfully with the server, it passes the error code to the wall-ink-server.  This error code will appear in the wall-ink-server logs.  The error code will also appear on the screen of the device in the URL it tried to reach unsuccessfully.
+
+#### voltage
+This is the voltage of the wall-ink device as reported by the esp8266. The voltage from the URL is updated in the device manager database each time the device checks in.
+
+#### width and height
+Each wall-ink device has the width and height of it's screen stored in it's firmware.  Some plugins are able to dynamically resize images based on these parameters passed in.  These parameters are updated in the device manager database each time a device checks in.
+
+
+
 
 # Nagios monitoring
