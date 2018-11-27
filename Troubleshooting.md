@@ -2,7 +2,11 @@
 #### Flashing the device doesn't change the password
 Admin mode settings are stored in the EEPROM.  Flashing the firmware will not clear these settings.  To clear the EEPROM, follow the [EEPROM clearing instructions](https://github.com/caedm/wall-ink/wiki/Wall-ink-Memory#flashing-the-device-doesnt-clear-the-eeprom).
 # Wall-ink device run-time errors
-The wall-ink device sketch is programmed to display some errors to the e-ink screen.  These errors have been broken down into two groups; Device connection errors and data transmission, handling, and security errors.
+The wall-ink device sketch is programmed to display some errors to the e-ink screen.  These errors have been broken down into two groups; device connection errors, and data transmission, handling, and security errors and described below.
+<img src="https://i.imgur.com/E6yCQgc.png" width=600>
+
+The device pictured above is experiencing the an error handled by the firmware sketch.  It is displaying the error:  "Error connecting to server".  The sketch also dumps to the screen a great deal of network connection information such as SSID, IP Address, device MAC Address, etc.  Also note that the device is showing that the last time that device ran it experienced an error "403" as specified in the URL.  An http error 403 is "forbidden".  This should help troubleshoot the problem.  To further trouble shoot a problem such as this, check the server web logs, the [wall-ink-server logs], enable the [server debug mode](https://github.com/caedm/wall-ink-server/wiki/Troubleshooting#wall-ink-server-debug-mode), and try manually accessing get_image.php from a web browser.  Note that the times specified on the e-ink screen for last successful and unsuccessful attempts are in Unix time format.
+
 ### Device connection errors
 Device connection errors occur when the wall-ink device is unable to establish a WiFi connection and establish communication with the server.
 
