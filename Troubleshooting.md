@@ -33,7 +33,7 @@ An "error 404" means that the URL requested by the wall-ink device was not found
 # Manually check the operation of the get_image.php script
 Check the "Base URL" in the [Admin mode](https://github.com/caedm/wall-ink/wiki/Admin-mode) on the wall-ink device to verify the device is accessing the correct server and URL.  Try accessing the "full URL" from a standard web browser and see if it is able to download the "wink" file.  
 
-# Base URL and Full server URL
+## Base URL and Full server URL
 The base URL is the location on the wall-ink server where the get_image.php script is located.  It is stored in the EEPROM of the wall-ink device.  It is set in the Admin mode console of the device, and will also be set by flashing the device IF the EEPROM has been cleared prior to flashing.  The base URL should be in the following format:
 
 http://my.server.com/get_image.php
@@ -66,7 +66,7 @@ If a wall-ink device experiences an error, it stores the error code in its RTC m
 This is the voltage of the wall-ink device as reported by the esp8266. The voltage from the URL is updated in the device manager database each time the device checks in.
 
 #### width and height
-Each wall-ink device has the width and height of it's screen stored in it's firmware.  Some plugins are able to dynamically resize images based on these parameters passed in.  These parameters are updated in the device manager database each time a device checks in.
+Each wall-ink device has the width and height of it's screen stored in it's firmware.  Width and height is measured in pixels.  Some plugins are able to dynamically resize images based on these parameters passed in.  These parameters are updated in the device manager database each time a device checks in.
 
 
 
