@@ -1,4 +1,3 @@
-## Printed Circuit board
 <img src="https://i.imgur.com/NRoH0lM.png" width="500">
 
 The circuit board houses the esp8266 and it's supporting circuit.  The electronics to drive the display are on a separate board sourced from Waveshare.  There is a notch in the PCB for the 1000uF capacitor so it will fit in the case.  See the [parts list](https://github.com/caedm/wall-ink/wiki/Partslist) for full details of each part on the board.
