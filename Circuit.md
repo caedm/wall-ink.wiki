@@ -5,7 +5,7 @@ The eagle files for the circuit are included in the files here on github.  The c
 
 ## Screen and screen hat
 
-The 7.5" 640x384 pixel e-ink display from either "Good Display" or "Waveshare" is fully supported.  The [case], [firmware](https://github.com/caedm/wall-ink/wiki/Firmware) and [server side software](https://github.com/caedm/wall-ink-server) are all designed to fully support this setup.   Other sizes are possible, but would require some code modification and a new case to be designed.
+The 7.5" 640x384 pixel e-ink display from either "Good Display" or "Waveshare" is fully supported.  The [case](https://github.com/caedm/wall-ink/wiki/7.5%22-Wall-ink-case), [firmware](https://github.com/caedm/wall-ink/wiki/Firmware) and [server side software](https://github.com/caedm/wall-ink-server) are all designed to fully support this setup.   Other sizes are possible, but would require some code modification and a new case to be designed.
 
 <img src="https://i.imgur.com/bR7Etyk.png" height="350">
 
