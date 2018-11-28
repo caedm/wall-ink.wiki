@@ -1,7 +1,7 @@
 ## Eagle Circuit
 <img src="https://i.imgur.com/yiEXq9H.png" width="800">
 
-The eagle files for the circuit are included in the files here on github.  The circuit is relatively simple, but was thoroughly researched and implemented correctly to include all necessary power regulation and filtering to make the device reliable.  The parts used were chosen to make the device inexpensive, yet reliable and long lasting.  See the discussion for each part of the circuit for details.
+The eagle files for the circuit are included in the files here on github.  The circuit is relatively simple, but was thoroughly researched and implemented correctly to include all necessary power regulation and filtering to make the device reliable.  The [parts used](https://github.com/caedm/wall-ink/wiki/Partslist) were chosen to make the device inexpensive, yet reliable and long lasting.  See the discussion for each part of the circuit for details.
 
 ## Screen and screen hat
 
