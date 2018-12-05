@@ -119,7 +119,7 @@ This is the SSID of the last wireless access point the ESP8266 connected to.
 #### password
 This is the password of the last wireless access point the ESP8266 connected to.
 #### imageHash
-This is a hash of the last image to have been downloaded and displayed to the screen.  This is referred to as "chunk 4" in the wink file header.
+This is a hash of the last image to have been downloaded and displayed to the screen.  This is referred to as ["chunk 4"](https://github.com/caedm/wall-ink-server/wiki/Wall-ink-image-formats-and-image-handling#header-chunk-4--image-message-authentication-code) in the [wink file header](https://github.com/caedm/wall-ink-server/wiki/Wall-ink-image-formats-and-image-handling#wink-file-header).
 #### errorCode
 This is the last unreported error to have occurred. It will upload this next time it contacts the server, and then reset the value to 0.
 
