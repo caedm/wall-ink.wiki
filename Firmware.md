@@ -19,7 +19,7 @@
 The Wall-Ink firmware was written for the ESP8266 using the Arduino stack. It downloads an image, displays it to a screen, and sleeps for a while.
 
 # Building
-The firmware was built using Arduino IDE 1.8.5. It used ESP8266 board version 2.3.0. It used commit af110914ef6618a974a062a860185aeeb0dc9e67 of the library found here: https://github.com/caedm/GxEPD. It used the Adafruit GFX library version 1.2.3. Later versions of these libraries may work, but these are included for reference in case they don't.
+The firmware was built using Arduino IDE 1.8.7. It used ESP8266 board version 2.4.2. It used commit af110914ef6618a974a062a860185aeeb0dc9e67 of the library found here: https://github.com/caedm/GxEPD. It used the Adafruit GFX library version 1.2.3. Later versions of these libraries may work, but these are included for reference in case they don't.
 
 ## Setup Your Build Environment
 First, you need to install the Arduino IDE. To do this, download the IDE from Arduino's website: https://www.arduino.cc/en/Main/Software
@@ -36,8 +36,7 @@ Go to ```Sketch -> Include Library -> Manage Libraries``` and add the ```Adafrui
 
 Go to ```File -> Preferences``` and paste ```http://arduino.esp8266.com/stable/package_esp8266com_index.json``` into the ```Additional Board Manager URLs``` field and hit 'okay'
 
-Go to ```Tools -> Board: -> Boards Manager``` and search for ESP8266; install version 2.3.0 ```As of Feb 07, 2018, version 2.4.0 breaks this sketch```
-
+Go to ```Tools -> Board: -> Boards Manager``` and search for ESP8266; install version 2.4.2 
 Go to ```Tools -> Board:``` and select ```Generic ESP8266 Module```
 
 Go to ```File -> Open``` and select the ```stream_screen.ino``` sketch in ```door-display/Arduino/stream_screen```
