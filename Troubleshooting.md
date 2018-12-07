@@ -46,4 +46,4 @@ The get_image.php script builds an image based on the MAC address passed to it f
 An "error 404" means that the URL requested by the wall-ink device was not found by the web server.  
 
 #### "Error 8: Replay attack detected"
-The device expects that each time it checks in, time will have passed. If that doesn't happen, possibly because someone is just resending the same .wink file, this error will be displayed.
+The device expects that each time it checks in, time will have passed. If that doesn't happen, possibly because someone is just resending the same .wink file, this error will be displayed.  This error can also be triggered if a plugin is broken, is not writing a new wink file, and is sending an old copy of a wink file to a device.
