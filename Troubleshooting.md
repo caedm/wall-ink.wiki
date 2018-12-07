@@ -8,8 +8,10 @@ First off, the device will only update the screen IF the image it has downloaded
 The second reason why a wall-ink device will not update the screen is if there is a problem on the wall-ink-server, and a device checks in and an image cannot be downloaded for some reason, by default, the device will keep the current image on the screen and try back later.  It will try to connect back several times before giving up and placing and error on the screen.  The check-ins will be logged on the wall-ink-server, but the device screen will not change until several failed attempts have occurred.  This "feature" was enabled to allow systems administrators time to be notified by the Nagios script of a failure and fix the problem before all of the devices appear to be broken, causing phone calls, etc.
 
 # Debug mode
-Putting the wall-ink device in debug mode enables the serial port on the printed circuit board.  The serial port displays detailed line-by-line operations that are being run in the firmware.
-<img src="https://i.imgur.com/xeLgBpA.png">
+Putting the wall-ink device in [debug mode](https://github.com/caedm/wall-ink/wiki/Admin-mode#debug-mode-1) enables the serial port on the printed circuit board.  The serial port displays detailed line-by-line operations that are being run in the firmware.
+
+<img src="https://i.imgur.com/xeLgBpA.png" width=500>
+
 # Wall-ink device run-time errors
 The wall-ink device sketch is programmed to display some errors to the e-ink screen.  These errors have been broken down into two groups; device connection errors, and data transmission, handling, and security errors and described below.
 <img src="https://i.imgur.com/E6yCQgc.png" width=600>
