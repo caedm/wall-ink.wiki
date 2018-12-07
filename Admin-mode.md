@@ -35,5 +35,6 @@ Notice that the screen will display a banner over the image to remind the user t
 
 Example serial output on a wall-ink device in debug mode:
 
-<img src="https://i.imgur.com/GPDc3NC.png">
+<img src="https://i.imgur.com/xeLgBpA.png">
+
 
