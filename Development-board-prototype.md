@@ -8,9 +8,13 @@ You will also need a Waveshare e-ink screen. The wall-ink firmware and wall-ink-
 
 <img src="https://i.imgur.com/rqOPrxf.png" width="400">
 
-The image below shows the color-coded wiring needed to interface the development board with the e-ink HAT.  The switch and the 470 Ohm resistor are only needed to use [[Admin mode]].
 
-<img src="https://i.imgur.com/EimzrMy.png" width="400">
+
+
+The image below shows the color-coded wiring needed to interface the development board with the e-ink HAT.  The switch and the 470 ohm resistor are only needed to use [[Admin mode]].  The 470 ohm resistor with the cyan wire is used to bring the esp8266 out of deep sleep.
+
+<img src="https://i.imgur.com/3xMpCZQ.png" width="500">
+
 
 The image below shows all of the minimum parts hooked together to make a wall-ink prototype.  You can use a breadboard if you want, but it will require more parts, like additional wires and header pins since the Waveshare HAT breakout cable has female connectors, and the ESP8266 typically almost completely fills a breadboard.  
 
