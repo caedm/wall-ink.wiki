@@ -11,7 +11,7 @@ You will also need a Waveshare e-ink screen. The wall-ink firmware and wall-ink-
 
 
 
-The image below shows the color-coded wiring needed to interface the development board with the e-ink HAT.  The switch and the 470 ohm resistor are only needed to use [[Admin mode]].  The 470 ohm resistor with the cyan wire is used to bring the esp8266 out of deep sleep.
+The image below shows the color-coded wiring needed to interface the development board with the e-ink HAT.  The switch and the 470 ohm resistor are only needed to use [[Admin mode]].  The 470 ohm resistor with the cyan/blue wire is used to bring the esp8266 out of deep sleep.
 
 <img src="https://i.imgur.com/3xMpCZQ.png" width="500">
 
