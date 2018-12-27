@@ -2,7 +2,7 @@ A development board prototype is a very fast, cheap, and convenient way to do a 
 
 When ordering an ESP8266 development board, make sure to get an ESP-12 module.  There are many flavors of ESP8266, but wall-ink was designed to run only on an ESP-12, and tested specifically on the ESP-12F.
 
-<img src="https://i.imgur.com/3qNuTQ9.png" width="400">
+<img src="https://i.imgur.com/I7lSneW.png" width="400">
 
 You will also need a Waveshare e-ink screen. The wall-ink firmware and wall-ink-server software were designed to handle multiple size screens, but much of the deveopment focused on handling the 7.5 inch screen size.  The 7.5 inch Waveshare screen will come with the screen, a HAT, a ribbon cable extender, some mounting hardware for the HAT and a JST PH 2.0mm breadboard breakout cable as seen below.  This breakout cable is very handy to plug the HAT directly into the pins of the development board as seen in the picture above.
 
@@ -18,7 +18,9 @@ The image below shows the color-coded wiring needed to interface the development
 
 The image below shows all of the minimum parts hooked together to make a wall-ink prototype.  You can use a breadboard if you want, but it will require more parts, like additional wires and header pins since the Waveshare HAT breakout cable has female connectors, and the ESP8266 typically almost completely fills a breadboard.  
 
-<img src="https://i.imgur.com/OLuOBQk.png" width="400">
+
+<img src="https://i.imgur.com/GLrBuOR.png" width="400">
+
 
 # Parts list:
 | Quantity | Item              | Notes                    | Example supplier |
