@@ -18,7 +18,7 @@ Many of these examples are bulk purchases for building 50-100 units.
 | 3 | 1/8 watt, 5mm spacing 10k Ohm resistor | Other resistance values were tested, but these seemed to be the most reliable. | https://www.ebay.com/itm/251931248978 |
 | 3 | 1/8 watt, 5mm spacing 470 Ohm resistor | Other resistance values were tested, but these seemed to be the most reliable.  | https://www.ebay.com/itm/251931239090 |
 | 1 | 1x3 pitch pin header, right angle, 2.54mm | Used to interface with the serial flash module | https://www.ebay.com/itm/282838405203 |
-| 1 | SS13D07 Slide Switch 1P3T 4Pin W/ Handle 6mm 3 position |Admin-Run-Flash switch | https://www.ebay.com/itm/201752610967 |
+| 1 | SS13D07 Slide Switch 1P3T 4Pin W/ Handle 6mm 3 position |Admin-Run-Flash switch.  The slider on the switch may be too long to fit inside the case.  Simply cut off part of the slider with a pair of diagonal cutters. | https://www.ebay.com/itm/201752610967 |
 | 1 | 6x6x14.5mm Right Angle 2 Pin Momentary Tactile Tact Push Button Switch | Reset switch | https://www.ebay.com/itm/182286331698 |
 | 1 | Micro JST PH 2.0 2Pin Right-Angle Socket Male and Connector Female w./ wire | Power cable between battery plates and the PCB | https://www.ebay.com/itm/263418795201 |
 | 1 | JST-PH 2.0mm Pitch 8-Pin Male Right Angle Connector Shrouded Header Socket | Used to interface with the Waveshare driver board | https://www.ebay.com/itm/181705655724 |
