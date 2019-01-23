@@ -8,4 +8,4 @@ The [wall-ink-server](https://github/caedm/wall-ink-server) was written by the s
 ### wall-ink-php ###
 The [wall-ink-php](https://github.com/bajensen/wall-ink-php) project was written by bajensen and was written entirely in PHP using the imageMagick PHP libraries.  It was written specifically to interface with a custom in-house scheduling system.  It includes a management site and an engine to create images, but does not currently include code to interface with other calendaring systems.
 
-### wall-ink-server plugins###
+### wall-ink-server plugins ###
