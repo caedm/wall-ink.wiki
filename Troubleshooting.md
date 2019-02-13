@@ -6,7 +6,7 @@ Admin mode settings are stored in the EEPROM.  Flashing the firmware will not cl
 
 This situation occurs when the esp8266 is flashed with the wrong board manager.  Check for the correct Arduino board manager version in the sketch and flash again with the correct board manager.
 
-### The device does not seem to be updating, even after manually rebooting it!
+# The device does not seem to be updating, even after manually rebooting it!
 First off, the device will only update the screen IF the image it has downloaded is different than the one downloaded previously.  It compares the hash of the previous image to the current image, and just turns off if they are the same.
 
 The second reason why a wall-ink device will not update the screen is if there is a problem on the wall-ink-server, and a device checks in and an image cannot be downloaded for some reason, by default, the device will keep the current image on the screen and try back later.  It will try to connect back several times before giving up and placing and error on the screen.  The check-ins will be logged on the wall-ink-server, but the device screen will not change until several failed attempts have occurred.  This "feature" was enabled to allow systems administrators time to be notified by the Nagios script of a failure and fix the problem before all of the devices appear to be broken, causing phone calls, etc.
