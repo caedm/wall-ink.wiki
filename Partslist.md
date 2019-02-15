@@ -27,7 +27,7 @@ Many of these examples are bulk purchases for building 50-100 units.
 | 1 pair | One positive battery terminal and one negative battery terminal | Do note that not all battery terminals are exactly the same size.  Make sure to match the size of your battery terminals to the case that you 3D print.  You may need to alter the 3D print model to match your terminals. | https://www.amazon.com/VNDEFUL-Battery-Positive-Negative-Conversion/dp/B072379C1R/ |
 | 2 | M2 x 6mm Black Phillips Cross Pan Head Self Tapping Electronic Screws | These longer screws are used to secure the screen assembly to the case back that is attached to the wall.  This is to prevent "curious hands" from removing the device from the wall. | https://www.ebay.com/itm/182563734073 |
 | 4 | M2 x 4mm Black PHillips Cross Pan Head Self Tapping Electronic Screws | These shorter screws are used to attach the PCB to the case. | https://www.ebay.com/itm/182563732464 |
-|  | 3M double-sided 467MP 200MP adhesive tape| Used to attach faceplate to screen front.  Other adhesives may work.|  |
+|  | 3M double-sided 467MP 200MP adhesive tape| Used to attach faceplate to screen front.  Other adhesives may work.| https://www.ebay.com/itm/272609732550 |
 ## Custom built parts
 | Quantity | Item | Notes | Example supplier |
 | -------- | ---- | ----- | ---------------- |
