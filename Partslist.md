@@ -9,7 +9,7 @@ Many of these examples are bulk purchases for building 50-100 units.
 | Quantity | Item | Notes | Example supplier |
 | -------- | ---- | ----- | ---------------- |
 | 1 | ESP8266 microprocessor (ESP-12F tested with firmware) | Any ESP-12 module should work, but we specifically used ESP-12F from AI Thinker in all of our development and testing | https://www.ebay.com/itm/282048397266 |
-| 1 | 640x384, 7.5inch E-Ink display.  Black and white ONLY. | See article on [screens and driver boards](https://github.com/caedm/wall-ink/wiki/Screens-and-Driver-Boards) for compatibility. |  https://www.ebay.com/itm/Black-White-7-5inch-E-Ink-raw-display-e-paper-panel-640x384-SPI-for-Raspberry-Pi/253170071048?hash=item3af21cb608:g:U-kAAOSwvtFZxhkP |
+| 1 | 640x384, 7.5inch E-Ink display.  Black and white ONLY. | See article on [screens and driver boards](https://github.com/caedm/wall-ink/wiki/Screens-and-Driver-Boards) for compatibility. |  Item discontinued by manufacturer |
 | 1 | GooDisplay DESPI-C02 driver board | See article on [screens and driver boards](https://github.com/caedm/wall-ink/wiki/Screens-and-Driver-Boards) for compatibility. |http://www.buy-lcd.com/development-kit-connection-adapter-board-for-e-paper-display-demo-kit-p0027.html|
 | 1 | 6 Pin USB 2.0 to TTL UART Module Serial Converter CH340G Module STC 5V/3.3V | Any USB to Serial converter will work, but this style was designed to work with the 1x3 pitch pin header below.  | https://www.ebay.com/itm/322596456070 |
 | 1 | HT7333 3.3v voltage regulator in SOT-89 package | See discussion on [power regulation](https://github.com/caedm/wall-ink/wiki/Circuit#power-regulation) for more information on the HT7333 | https://www.ebay.com/itm/251146519807 |
